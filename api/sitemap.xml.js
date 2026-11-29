@@ -67,6 +67,8 @@ const STATIC = [
     'first-1000-budget-antiques',
     // 2026-11-27 第三批长尾文章
     'ming-qing-small-porcelain-price-bands','judging-porcelain-from-photos','seals-collecting-guide',
+    // 2026-11-29 第四批长尾文章
+    'yixing-teapot-singapore','peranakan-silver-collecting','porcelain-shards-value',
   ].map(slug => ({ loc: `/insights/${slug}`, lastmod: LAUNCH })),
 ];
 

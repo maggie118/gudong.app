@@ -69,6 +69,8 @@ const STATIC = [
     'ming-qing-small-porcelain-price-bands','judging-porcelain-from-photos','seals-collecting-guide',
     // 2026-11-29 第四批长尾文章
     'yixing-teapot-singapore','peranakan-silver-collecting','porcelain-shards-value',
+    // 2026-11-30 第五批长尾文章（新加坡/东南亚/欧美）
+    'hongmu-table-value-singapore','chu-dau-vs-jingdezhen','chinese-export-porcelain-europe',
   ].map(slug => ({ loc: `/insights/${slug}`, lastmod: LAUNCH })),
 ];
 

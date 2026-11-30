@@ -1,13 +1,91 @@
 {
-  "updated": "2026-11-29",
-  "count": 89,
+  "updated": "2026-11-30",
+  "count": 92,
   "latest": [
-    "peranakan-silver-collecting",
-    "porcelain-shards-value",
-    "yixing-teapot-singapore",
-    "judging-porcelain-from-photos"
+    "chinese-export-porcelain-europe",
+    "chu-dau-vs-jingdezhen",
+    "hongmu-table-value-singapore",
+    "peranakan-silver-collecting"
   ],
   "articles": [
+    {
+      "slug": "chinese-export-porcelain-europe",
+      "kicker": {
+        "zh": "鉴定与辨伪 · 外销瓷",
+        "en": "AUTHENTICATION · EXPORT PORCELAIN"
+      },
+      "title": {
+        "zh": "欧洲家族收藏里的中国外销瓷：18 世纪原件与后期仿品怎么分",
+        "en": "Chinese export porcelain in European homes: 18th-century originals versus later copies"
+      },
+      "desc": {
+        "zh": "分清 18 世纪原件、代尔夫特陶、19 至 20 世纪后仿、现代加彩四类；纹章瓷溢价与英欧出售渠道的真实折价。",
+        "en": "Separating 18th-century originals from Delft, later copies and added decoration; armorial premiums and exit routes."
+      },
+      "date": "2026-11-30",
+      "read": {
+        "zh": "7 分钟",
+        "en": "7 min"
+      },
+      "mark": "欧",
+      "tone": "guide",
+      "series": {
+        "zh": "器物与杂项",
+        "en": "Objects & Misc"
+      }
+    },
+    {
+      "slug": "chu-dau-vs-jingdezhen",
+      "kicker": {
+        "zh": "避坑手册 · 外销青花",
+        "en": "PITFALLS · EXPORT BLUE-AND-WHITE"
+      },
+      "title": {
+        "zh": "越南 Chu Dau 青花与景德镇青花怎么分：胎、釉、发色三处对看",
+        "en": "Vietnamese Chu Dau versus Jingdezhen blue-and-white: body, glaze and cobalt"
+      },
+      "desc": {
+        "zh": "15 世纪越南 Chu Dau 外销青花常被当作景德镇；胎土含铁、釉层薄、钴料发灰紫三处对看，附三类仿品与价格带。",
+        "en": "Chu Dau export wares are routinely sold as Jingdezhen; body iron, thin glaze and grey-violet cobalt settle it."
+      },
+      "date": "2026-11-30",
+      "read": {
+        "zh": "7 分钟",
+        "en": "7 min"
+      },
+      "mark": "越",
+      "tone": "pitfall",
+      "series": {
+        "zh": "器物与杂项",
+        "en": "Objects & Misc"
+      }
+    },
+    {
+      "slug": "hongmu-table-value-singapore",
+      "kicker": {
+        "zh": "行情观察 · 家具估价",
+        "en": "MARKET · FURNITURE VALUE"
+      },
+      "title": {
+        "zh": "家传清末红木八仙桌在新加坡能卖多少钱",
+        "en": "What a late-Qing rosewood eight-immortals table is worth in Singapore"
+      },
+      "desc": {
+        "zh": "先给区间 S$400–1,800，再拆材质、结构、雕工、漆面、尺寸五项；四种出售渠道的真实折价与压价话术。",
+        "en": "A S$400–1,800 band explained by wood, structure, carving, finish and size; four exit routes and their discounts."
+      },
+      "date": "2026-11-30",
+      "read": {
+        "zh": "7 分钟",
+        "en": "7 min"
+      },
+      "mark": "桌",
+      "tone": "market",
+      "series": {
+        "zh": "器物与杂项",
+        "en": "Objects & Misc"
+      }
+    },
     {
       "slug": "peranakan-silver-collecting",
       "kicker": {

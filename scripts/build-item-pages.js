@@ -222,7 +222,8 @@ function build(item, sellers, seats, template) {
   const dims = String(item.dimensions || '').trim();
 
   const metaZh = `${titleZh}」${eraZh}·${catZh}，藏家直供新加坡。`;
-  const descZh = `「${titleZh}」${eraZh}·${catZh}，藏家直供新加坡。${titleEn}。Seller-provided; advisory reference only — no authentication, no transaction.`;
+  const dimsText = String(item.dimensions || '').trim().replace(/高度：|口径：|底径：/g, (m) => m.replace('：', ' '));
+  const descZh = `「${titleZh}」${eraZh}·${catZh}${dimsText ? '（' + dimsText + '）' : ''}，藏家直供新加坡。${titleEn}。Seller-provided; advisory reference only — no authentication, no transaction.`;
   const pageTitle = `${titleZh} | ${titleEn} | Gudong.app`;
 
   let html = template;

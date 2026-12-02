@@ -237,10 +237,17 @@ function build(item, sellers, seats, template) {
   //    不再靠猜某个藏品的文件名，换模板也不会静默丢图）
   const needImage = html.includes('{{MAIN_IMAGE}}') || html.includes('{{MAIN_IMAGE_ABS}}');
   if (!needImage) stats.missing.push('{{MAIN_IMAGE}}');
-  // og:image 必须指向真实存在的文件，否则 Facebook 抓到空图（分享卡片一片空白）→ 缺图时退回品牌封面
-  const ogAbs = (mainImg && fs.existsSync(path.join(ROOT, 'assets', 'images', mainImg)))
-    ? mainUrl
-    : SITE + '/og-cover-v2.jpg';
+  // og:image 优先用 assets/share/<id>.jpg（1200×630 横版分享卡，FB 不裁切、不空白），
+  // 其次主图，最后退回品牌封面
+  const shareAbs = path.join(ROOT, 'assets', 'share', id + '.jpg');
+  const hasShare = fs.existsSync(shareAbs);
+  const ogAbs = hasShare
+    ? `${SITE}/assets/share/${id}.jpg`
+    : ((mainImg && fs.existsSync(path.join(ROOT, 'assets', 'images', mainImg))) ? mainUrl : SITE + '/og-cover-v2.jpg');
+  const ogMeta = hasShare
+    ? '    <meta property="og:image:width" content="1200">\n    <meta property="og:image:height" content="630">\n    <meta property="og:image:type" content="image/jpeg">\n'
+    : '';
+  html = html.split('{{OG_IMAGE_META}}').join(ogMeta);
   html = html.split('{{OG_IMAGE_ABS}}').join(ogAbs);
   html = html.split('{{MAIN_IMAGE_ABS}}').join(mainUrl);
   html = html.split('{{MAIN_IMAGE}}').join(mainImg);

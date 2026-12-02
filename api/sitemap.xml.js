@@ -114,17 +114,15 @@ function esc(s) {
 
 function buildXml(staticUrls, items, sellers) {
   const parts = ['<?xml version="1.0" encoding="UTF-8"?>'];
-  parts.push('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">');
+  parts.push('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">');
   for (const u of staticUrls) {
     parts.push(`  <url>`);
     parts.push(`    <loc>${esc(SITE + u.loc)}</loc>`);
-    if (u.lastmod) parts.push(`    <lastmod>${esc(u.lastmod)}</lastmod>`);
     parts.push(`  </url>`);
   }
   for (const s of sellers) {
     parts.push(`  <url>`);
     parts.push(`    <loc>${esc(SITE + s.loc)}</loc>`);
-    if (s.lastmod) parts.push(`    <lastmod>${esc(s.lastmod)}</lastmod>`);
     parts.push(`  </url>`);
   }
   for (const it of items) {
@@ -135,6 +133,11 @@ function buildXml(staticUrls, items, sellers) {
     // 页面的新条目（例如刚上架、图片还没处理完的）。
     parts.push(`    <loc>${esc(SITE + '/items/' + encodeURIComponent(it.item_id))}</loc>`);
     if (it.lastmod) parts.push(`    <lastmod>${esc(it.lastmod)}</lastmod>`);
+    for (const img of (it.images || [])) {
+      parts.push(`    <image:image>`);
+      parts.push(`      <image:loc>${esc(img)}</image:loc>`);
+      parts.push(`    </image:image>`);
+    }
     parts.push(`  </url>`);
   }
   parts.push('</urlset>');
@@ -151,9 +154,11 @@ export default function handler(req, res) {
     ? snap.data.newListing
         .map(it => ({
           item_id: String(it.item_id || ''),
-          lastmod: toDateStr(it._createdTime || it.listed_at || ''),
+          lastmod: toDateStr(it.listed_at || it._createdTime || ''),
           // build-item-pages.js 只给有图的条目生成页面，这里用同一条判据
           prerendered: !!String(it.img_file || '').trim(),
+          images: String(it.img_file || '').trim().split(/\s+/).filter(Boolean).slice(0, 4)
+            .map(f => SITE + '/assets/images/' + f.split('/').map(encodeURIComponent).join('/'))
         }))
         .filter(it => it.item_id)
     : [];

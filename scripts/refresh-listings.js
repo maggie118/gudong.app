@@ -486,6 +486,21 @@ async function main() {
     sellers = null;
   }
   if (Array.isArray(sellers) && sellers.length) {
+    // —— 创始藏家编号回填：表格里这一列常被漏填，空值时沿用上一次 listings.json 的值，
+    //    避免「号已经发出去、站上却消失」。以表格为最终口径，只有空值才回填。
+    const prevFounding = new Map();
+    if (old && Array.isArray(old.sellers)) {
+      for (const s of old.sellers) {
+        const sid = String((s && s.seller_id) || '').trim();
+        const no = padFoundingNo(s && s.founding_no);
+        if (sid && no) prevFounding.set(sid, no);
+      }
+    }
+    sellers = sellers.map(s => {
+      if (padFoundingNo(s.founding_no)) return s;
+      const prev = prevFounding.get(String(s.seller_id || '').trim());
+      return prev ? Object.assign({}, s, { founding_no: prev }) : s;
+    });
     // —— 藏馆展示期 1 年：到期藏馆自动下架（移出公开 sellers）——
     const withGalleryExpiry = sellers.map(s => Object.assign({}, s, { gallery_expires_at: galleryExpiry(s) }));
     const expiredGalleries = withGalleryExpiry.filter(s => s.gallery && s.gallery_expires_at && s.gallery_expires_at <= todayStr);

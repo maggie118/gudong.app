@@ -237,6 +237,11 @@ function build(item, sellers, seats, template) {
   //    不再靠猜某个藏品的文件名，换模板也不会静默丢图）
   const needImage = html.includes('{{MAIN_IMAGE}}') || html.includes('{{MAIN_IMAGE_ABS}}');
   if (!needImage) stats.missing.push('{{MAIN_IMAGE}}');
+  // og:image 必须指向真实存在的文件，否则 Facebook 抓到空图（分享卡片一片空白）→ 缺图时退回品牌封面
+  const ogAbs = (mainImg && fs.existsSync(path.join(ROOT, 'assets', 'images', mainImg)))
+    ? mainUrl
+    : SITE + '/og-cover-v2.jpg';
+  html = html.split('{{OG_IMAGE_ABS}}').join(ogAbs);
   html = html.split('{{MAIN_IMAGE_ABS}}').join(mainUrl);
   html = html.split('{{MAIN_IMAGE}}').join(mainImg);
   swap('item-ngcy-05', id);
@@ -356,6 +361,16 @@ function main() {
   }
 
   console.log(`build-item-pages: ${created} page(s) written from ${path.relative(ROOT, SRC)}`);
+
+  // 清理陈旧页面：已下架/删除的藏品，页面还留在 items/ 会被公开访问，
+  // 分享时往往 og:image 早已 404（卡片空白）。这里按当前数据源对齐，删掉不在架上的页。
+  const keep = new Set(items.map((it) => String(it.item_id).trim() + '.html'));
+  let purged = 0;
+  for (const f of fs.readdirSync(OUT_DIR)) {
+    if (!f.endsWith('.html') || f.startsWith('_')) continue;
+    if (!keep.has(f)) { fs.unlinkSync(path.join(OUT_DIR, f)); purged += 1; }
+  }
+  if (purged) console.log(`  清理不在架藏品页 ${purged} 个`);
   if (createdIds.length) console.log('  ' + createdIds.join(', '));
   if (skipped.length) console.log('SKIP:\n  ' + skipped.join('\n  '));
   if (warnings.length) {

@@ -225,6 +225,19 @@ function build(item, sellers, seats, template) {
   const dimsText = String(item.dimensions || '').trim().replace(/高度：|口径：|底径：/g, (m) => m.replace('：', ' '));
   const descZh = `「${titleZh}」${eraZh}·${catZh}${dimsText ? '（' + dimsText + '）' : ''}，藏家直供新加坡。${titleEn}。Seller-provided; advisory reference only — no authentication, no transaction.`;
   const pageTitle = `${titleZh} | ${titleEn} | Gudong.app`;
+  // 分享卡标题只放中文短标题（双语+站名会被 Facebook 截断），品牌靠 og:site_name 补
+  const ogTitle = titleZh;
+  const KW_EN = {
+    '瓷器': 'Chinese porcelain', '陶瓷': 'Chinese ceramics', '玉器': 'Chinese jade',
+    '铜器': 'Chinese bronze', '钱币': 'Chinese coins', '书画': 'Chinese paintings',
+    '佛像': 'Buddhist sculpture', '家具': 'Chinese furniture', '木器': 'Chinese woodwork',
+    '珠宝': 'Chinese jewellery', '杂项': 'Chinese works of art'
+  };
+  const keywords = [
+    'Singapore antiques', '新加坡古董', '藏家直供', 'collector direct',
+    eraZh, eraEn, catZh, catEn, KW_EN[catZh] || catEn,
+    titleEn, 'Gudong', '古董圈'
+  ].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(', ');
 
   let html = template;
   const stats = { replaced: 0, missing: [] };
@@ -259,9 +272,10 @@ function build(item, sellers, seats, template) {
   const headRules = [
     [/<title>[\s\S]*?<\/title>/, `<title>${esc(pageTitle)}</title>`],
     [/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(descZh)}">`],
-    [/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(pageTitle)}">`],
+    [/<meta name="keywords" content="[^"]*">/, `<meta name="keywords" content="${esc(keywords)}">`],
+    [/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(ogTitle)}">`],
     [/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(descZh)}">`],
-    [/<meta name="twitter:title" content="[^"]*">/, `<meta name="twitter:title" content="${esc(`${titleZh} | ${titleEn} | Singapore | Gudong.app`)}">`],
+    [/<meta name="twitter:title" content="[^"]*">/, `<meta name="twitter:title" content="${esc(`${ogTitle} | Gudong.app`)}">`],
     [/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${esc(descZh)}">`],
     [/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(Object.assign({
       '@context': 'https://schema.org',

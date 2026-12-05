@@ -236,7 +236,7 @@ const BUYER_LIST_SECTION = `
         <section id="buyer-list" aria-label="买家名单 Buyer list">
             <div class="sidx-band">
                 <div>
-                    <div class="sidx-band-kicker">Buyer list · 买家名单</div>
+                    <div class="sidx-band-kicker"><span class="zh">买家名单</span><span class="en">Buyer list</span></div>
                     <h2 class="sidx-band-title">
                         <span class="zh">关注藏家，新上架先通知您</span>
                         <span class="en">Follow the collectors you like</span>

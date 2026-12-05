@@ -500,7 +500,7 @@
     if (window.google && window.google.accounts && window.google.accounts.id) draw();
     else {
       var s = document.createElement('script');
-      s.src = 'https://accounts.google.com/gsi/client';
+      s.src = 'https://accounts.google.com/gsi/client?hl=' + (document.documentElement.getAttribute('data-lang') === 'en' ? 'en' : 'zh_CN');
       s.async = true; s.defer = true; s.onload = draw;
       document.head.appendChild(s);
     }

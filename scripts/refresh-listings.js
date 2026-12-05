@@ -347,8 +347,8 @@ function buildAutoIntel(items) {
       type: 'compare',
       zh: PREFIX_COMPARE + '\u540c\u4e3a' + bestPair.cat + '\uff0c\u4e00\u4ef6\u6807\u4ef7 S$' + lowPrice +
           '\uff0c\u53e6\u4e00\u4ef6 S$' + highPrice + '\uff0c\u4ef7\u5dee\u7ea6 ' + pct + '%\u3002',
-      en: PREFIX_EN_COMPARE + 'within ' + bestPair.cat + ', one listed at S$' + lowPrice +
-          ' vs S$' + highPrice + ' \u2014 spread ~' + pct + '%.',
+      en: PREFIX_EN_COMPARE + 'two ' + (CAT_EN[bestPair.cat] || bestPair.cat) + ' pieces, one at S$' + lowPrice +
+          ', the other at S$' + highPrice + ' \u2014 spread ~' + pct + '%.',
       meta: META_COMPARE,
       metaEn: META_EN_COMPARE,
     });

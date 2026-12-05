@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-SG">
 <head>
+    <script id="gd-lang-init">(function(){var d=document.documentElement,l=null;try{l=localStorage.getItem('gudong_lang')}catch(e){}if(l!=='en'&&l!=='zh'){var n=((navigator.language||navigator.userLanguage||'en')+'').toLowerCase();l=(n.indexOf('zh')===0)?'zh':'en';try{localStorage.setItem('gudong_lang',l)}catch(e){}}d.setAttribute('data-lang',l);d.lang=(l==='zh')?'zh-SG':'en-SG';function syncBody(){if(!document.body)return;document.body.setAttribute('data-lang',d.getAttribute('data-lang')||l);}if(document.body)syncBody();document.addEventListener('DOMContentLoaded',function(){syncBody();var map={toggleLang:1,setLang:1};Object.keys(map).forEach(function(k){var o=window[k];if(typeof o!=='function')return;window[k]=function(){var r=o.apply(this,arguments);var c=document.body.getAttribute('data-lang')||l;d.setAttribute('data-lang',c);d.lang=(c==='zh')?'zh-SG':'en-SG';return r;};});});})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Antique Inspection Checklist｜古董验货清单（可打印）｜Gudong.app</title>
@@ -27,8 +28,8 @@
   --paper: #FFFFFF;
 }
 * { box-sizing: border-box; }
-body[data-lang="en"] .zh { display: none; }
-body[data-lang="zh"] .en { display: none; }
+html[data-lang="en"] .zh, body[data-lang="en"] .zh { display: none !important; }
+html[data-lang="zh"] .en, body[data-lang="zh"] .en { display: none !important; }
 html, body { margin: 0; padding: 0; }
 body {
   background: var(--bg);
@@ -134,6 +135,7 @@ body {
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
 </style>
+<style id="gd-lang-css">html[data-lang="en"] .zh,body[data-lang="en"] .zh{display:none!important}html[data-lang="zh"] .en,body[data-lang="zh"] .en{display:none!important}</style>
 </head>
 <body data-lang="zh">
 

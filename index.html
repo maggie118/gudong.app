@@ -1989,12 +1989,12 @@
             <a href="./" class="sidebar-link active" onclick="closeSidebar()"><span class="zh">首页</span><span class="en">Home</span></a>
             <a href="./#today-finds" class="sidebar-link" onclick="closeSidebar()"><span class="zh">今日发现</span><span class="en">Today's Finds</span></a>
             <a href="collection" class="sidebar-link" onclick="closeSidebar()"><span class="zh">藏品库</span><span class="en">Collection</span></a>
-            <a href="categories/porcelain" class="sidebar-sub" onclick="closeSidebar()"><span class="zh">· 瓷器</span><span class="en">· Porcelain</span></a>
-            <a href="categories/jade" class="sidebar-sub" onclick="closeSidebar()"><span class="zh">· 玉器</span><span class="en">· Jade</span></a>
-            <a href="categories/bronze" class="sidebar-sub" onclick="closeSidebar()"><span class="zh">· 铜器</span><span class="en">· Bronzes</span></a>
-            <a href="categories/coins" class="sidebar-sub" onclick="closeSidebar()"><span class="zh">· 钱币</span><span class="en">· Coins</span></a>
+            <a href="categories/porcelain" class="sidebar-sub" onclick="closeSidebar()"><span class="zh">· 瓷器</span><span class="en">· Porcelain &amp; Ceramics</span></a>
+            <a href="categories/jade" class="sidebar-sub" onclick="closeSidebar()"><span class="zh">· 玉器</span><span class="en">· Jade &amp; Hardstones</span></a>
+            <a href="categories/bronze" class="sidebar-sub" onclick="closeSidebar()"><span class="zh">· 铜器</span><span class="en">· Archaic &amp; Later Bronzes</span></a>
+            <a href="categories/coins" class="sidebar-sub" onclick="closeSidebar()"><span class="zh">· 钱币</span><span class="en">· Numismatics &amp; Coins</span></a>
             <a href="categories/paintings" class="sidebar-sub" onclick="closeSidebar()"><span class="zh">· 书画</span><span class="en">· Paintings &amp; Calligraphy</span></a>
-            <a href="categories/misc" class="sidebar-sub" onclick="closeSidebar()"><span class="zh">· 杂项</span><span class="en">· Miscellaneous</span></a>
+            <a href="categories/misc" class="sidebar-sub" onclick="closeSidebar()"><span class="zh">· 杂项</span><span class="en">· Works of Art &amp; Scholar&#39;s Objects</span></a>
             <a href="sellers/" class="sidebar-link" onclick="closeSidebar()"><span class="zh">私家藏馆</span><span class="en">Private Collections</span></a>
             <a href="#daily-intel" class="sidebar-link" onclick="closeSidebar()"><span class="zh">实时动态</span><span class="en">Live Pulse</span></a>
             <a href="insights" class="sidebar-link" onclick="closeSidebar()"><span class="zh">收藏知识</span><span class="en">Insights</span></a>
@@ -2016,18 +2016,18 @@
         <!-- ============ HERO ============ -->
         <section id="hero" style="padding-top: 0;">
             <div class="hero-clean">
-                <div class="hero-eyebrow"><span class="zh">南洋臻藏 · 世界共赏</span><span class="en">Where Nanyang Meets the World</span></div>
-                <div class="hero-title-main">
+                <div class="hero-eyebrow"><span class="zh">南洋臻藏 · 世界共赏</span><span class="en">SINGAPORE · SOUTHEAST ASIA · GLOBAL</span></div>
+                <h1 class="hero-title-main" style="margin-top:0">
                     <span class="zh">传世重器，静候知音</span>
-                    <span class="en">Rare Heirlooms, Awaiting Their Keeper</span>
-                </div>
+                    <span class="en">Where Nanyang Provenance Meets Global Collectors.</span>
+                </h1>
                 <div class="hero-subtitle">
                     <span class="zh">高古遗珍 · 名窑佳器 · 私人藏家网络</span>
-                    <span class="en">Ancient Relics · Imperial Kilns · Private Collector Network</span>
+                    <span class="en">Rare Chinese Antiques &amp; Heirlooms, Direct from Private Collections.</span>
                 </div>
                 <div class="hero-desc">
                     <span class="zh">免注册检索，直连私人藏家 —— 从南洋遗珍到中国名窑重器，一件一件看。</span>
-                    <span class="en">No sign-up. Search Nanyang relics and Chinese kiln masterworks, then talk to the collector directly.</span>
+                    <span class="en">No registration required. Browse curated imperial kiln porcelain, Hetian jade, and Southeast Asian heirlooms — then speak directly with private collectors via encrypted WhatsApp. Zero middlemen. Zero commission.</span>
                 </div>
 
                 <div class="search-lead">
@@ -2035,7 +2035,7 @@
                 </div>
                 <div class="search-box">
                     <input type="text" id="searchInput"
-                           placeholder="搜索藏品 / Search —「官窑」「娘惹瓷」「高古玉」…"
+                           placeholder="Search by dynasty, kiln, or form (e.g., Kangxi Blue &amp; White, Hetian Jade, Bronze Censer)..."
                            aria-label="搜索藏品" />
                     <button type="button" onclick="doSearch()" aria-label="搜索藏品 / Search">
                         <svg class="search-glass" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
@@ -2059,7 +2059,10 @@
                     <span class="zh"></span><span class="en"></span>
                 </div>
 
-                <a href="#today-finds" class="hero-btn"><span class="zh">开始浏览</span><span class="en">Explore the Collection</span></a>
+                <div class="hero-actions" style="display:flex;flex-wrap:wrap;gap:.8rem;align-items:center">
+                    <a href="#today-finds" class="hero-btn"><span class="zh">开始浏览</span><span class="en">Explore the Collection</span></a>
+                    <a href="#tools-strip" class="hero-btn" style="background:transparent;color:var(--color-primary-dark);border:1px solid var(--color-border)"><span class="zh">藏家工具包</span><span class="en">Collector's Toolkit</span></a>
+                </div>
             </div>
         </section>
 
@@ -2150,17 +2153,17 @@
             </div>
             <div class="browse-grid">
                 <a href="categories/porcelain" class="browse-card">
-                    <span class="cat-name zh">瓷器</span><span class="cat-name en">Porcelain</span>
+                    <span class="cat-name zh">瓷器</span><span class="cat-name en">Porcelain &amp; Ceramics</span>
                     <span class="cat-stats zh" data-cat-count="porcelain">— 件在售</span>
                     <span class="cat-stats en" data-cat-count="porcelain">— items</span>
                 </a>
                 <a href="categories/jade" class="browse-card">
-                    <span class="cat-name zh">玉器</span><span class="cat-name en">Jade</span>
+                    <span class="cat-name zh">玉器</span><span class="cat-name en">Jade &amp; Hardstones</span>
                     <span class="cat-stats zh" data-cat-count="jade">— 件在售</span>
                     <span class="cat-stats en" data-cat-count="jade">— items</span>
                 </a>
                 <a href="categories/coins" class="browse-card">
-                    <span class="cat-name zh">钱币</span><span class="cat-name en">Coins</span>
+                    <span class="cat-name zh">钱币</span><span class="cat-name en">Numismatics &amp; Coins</span>
                     <span class="cat-stats zh" data-cat-count="coins">— 件在售</span>
                     <span class="cat-stats en" data-cat-count="coins">— items</span>
                 </a>
@@ -2170,12 +2173,12 @@
                     <span class="cat-stats en" data-cat-count="paintings">— items</span>
                 </a>
                 <a href="categories/bronze" class="browse-card">
-                    <span class="cat-name zh">铜器</span><span class="cat-name en">Bronzes</span>
+                    <span class="cat-name zh">铜器</span><span class="cat-name en">Archaic &amp; Later Bronzes</span>
                     <span class="cat-stats zh" data-cat-count="bronze">— 件在售</span>
                     <span class="cat-stats en" data-cat-count="bronze">— items</span>
                 </a>
                 <a href="categories/misc" class="browse-card">
-                    <span class="cat-name zh">杂项</span><span class="cat-name en">Miscellaneous</span>
+                    <span class="cat-name zh">杂项</span><span class="cat-name en">Works of Art &amp; Scholar’s Objects</span>
                     <span class="cat-stats zh" data-cat-count="misc">— 件在售</span>
                     <span class="cat-stats en" data-cat-count="misc">— items</span>
                 </a>
@@ -2188,21 +2191,22 @@
         </section>
 
         <!-- ============ 05b 免费藏家工具（英文搜索入口） ============ -->
-        <section id="tools-strip" style="max-width:1080px;margin:2.4rem auto 0;padding:1.5rem 0 0;border-top:1px solid var(--color-border)">
-            <style>#tools-strip a{color:var(--color-primary-dark);text-decoration:none;border-bottom:1px solid rgba(154,118,53,.35)}#tools-strip a:hover{border-bottom-color:var(--color-primary)}</style>
-            <div class="zh" style="font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--color-bronze-muted);margin-bottom:.7rem">免费藏家工具</div>
-            <div class="en" style="font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--color-bronze-muted);margin-bottom:.7rem">Free Collector Tools</div>
-            <div class="zh" style="font-size:1rem;line-height:1.9">
-                <a href="insights/porcelain-marks" style="display:inline-block;margin:0 1.1rem .5rem 0">瓷器底款怎么看 →</a>
-                <a href="tools/year-since" style="display:inline-block;margin:0 1.1rem .5rem 0">年号年份计算器 →</a>
-                <a href="tools/ganzhi" style="display:inline-block;margin:0 1.1rem .5rem 0">干支公历换算 →</a>
-                <a href="tools/era-lookup" style="display:inline-block;margin:0 1.1rem .5rem 0">朝代年代速查 →</a>
+        <section id="tools-strip" style="max-width:1080px;margin:2.6rem auto 0;padding:1.6rem 0 0;border-top:1px solid var(--color-border)">
+            <style>#tools-strip a{color:var(--color-primary-dark);text-decoration:none;border-bottom:1px solid rgba(154,118,53,.3)}#tools-strip a:hover{border-bottom-color:var(--color-primary)}#tools-strip .tool-item{margin-bottom:1.05rem}</style>
+            <div class="zh" style="font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--color-bronze-muted);margin-bottom:.7rem">免费藏家参考工具</div>
+            <div class="en" style="font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--color-bronze-muted);margin-bottom:.7rem">FREE REFERENCE TOOLS FOR ASIAN ART COLLECTORS</div>
+            <div class="zh">
+                <div class="tool-item"><a href="insights/porcelain-marks">瓷器底款怎么看</a>　官窑款、民窑款、后加款与后朝仿前朝，四类款识逐条对照。</div>
+                <div class="tool-item"><a href="tools/year-since">年号年份计算器</a>　输入明清年号或公元年份，换算该年年号与距今年数。</div>
+                <div class="tool-item"><a href="tools/ganzhi">干支公历换算器</a>　干支纪年与公历互转，附六十甲子表。</div>
+                <div class="tool-item"><a href="tools/era-lookup">朝代年代速查</a>　从新石器文化到清代，起止年份一次看全。</div>
             </div>
-            <div class="en" style="font-size:1rem;line-height:1.9">
-                <a href="insights/porcelain-marks" style="display:inline-block;margin:0 1.1rem .5rem 0">Chinese reign mark identifier →</a>
-                <a href="tools/year-since" style="display:inline-block;margin:0 1.1rem .5rem 0">Reign mark era calculator →</a>
-                <a href="tools/ganzhi" style="display:inline-block;margin:0 1.1rem .5rem 0">Sexagenary cycle converter →</a>
-                <a href="tools/era-lookup" style="display:inline-block;margin:0 1.1rem .5rem 0">Chinese dynasty timeline →</a>
+            <div class="en" style="line-height:1.75">
+                <div class="tool-item"><a href="insights/porcelain-marks">Chinese Reign Mark Identifier</a><br>Imperial, folk and apocryphal marks — how to read a porcelain base, four mark types and six checks.</div>
+                <div class="tool-item"><a href="tools/ganzhi">Sexagenary-Gregorian Converter</a><br>Instantly translate Chinese cyclical dates (Ganzhi) found on porcelain inscriptions and paintings into exact Gregorian years.</div>
+                <div class="tool-item"><a href="tools/era-lookup">Chinese Dynasty &amp; Era Lookup</a><br>Quick chronological reference from Neolithic cultures through the Qing Dynasty.</div>
+                <div class="tool-item"><a href="tools/checklist">Printable Condition &amp; Inspection Checklist</a><br>A structured due-diligence guide for examining glaze, foot rims, and patina before acquiring a piece.</div>
+                <div class="tool-item"><a href="tools/contract">Bill of Sale &amp; Provenance Template</a><br>Generate a clean, bilingual private sale agreement for cross-border or in-person collector transactions.</div>
             </div>
         </section>
 
@@ -2222,33 +2226,33 @@
                 <a href="insights/porcelain-marks" class="insight-card">
                     <div class="insight-kicker zh">底款识别</div><div class="insight-kicker en">BASE MARKS</div>
                     <div class="insight-title zh">瓷器底款怎么看？</div>
-                    <div class="insight-title en">How to read a porcelain base mark</div>
+                    <div class="insight-title en">How to Read Chinese Porcelain Reign Marks: Imperial, Folk &amp; Apocryphal</div>
                     <div class="insight-desc zh">官窑、民窑、后朝仿前朝、后加款——底款里的信息比你想的多。</div>
-                    <div class="insight-desc en">Imperial, folk, later copies, added marks — a base mark says more than you think.</div>
+                    <div class="insight-desc en">Four mark types, six things to check, and the misconceptions that cost collectors money.</div>
                     <div class="insight-more zh">阅读文章 →</div><div class="insight-more en">Read article →</div>
                 </a>
                 <a href="insights/qing-porcelain-dating" class="insight-card">
                     <div class="insight-kicker zh">断代方法</div><div class="insight-kicker en">DATING</div>
                     <div class="insight-title zh">清代青花瓷如何断代？</div>
-                    <div class="insight-title en">Dating Qing blue-and-white</div>
+                    <div class="insight-title en">Dating Qing Dynasty Blue-and-White Porcelain: Glaze, Paste &amp; Cobalt Tone</div>
                     <div class="insight-desc zh">釉面、胎质、发色：三个最容易上手的断代维度。</div>
-                    <div class="insight-desc en">Glaze, body and pigment tone — three entry points for dating.</div>
+                    <div class="insight-desc en">Glaze sheen, paste density and cobalt tone — three readings that separate Kangxi, Yongzheng and Qianlong.</div>
                     <div class="insight-more zh">阅读文章 →</div><div class="insight-more en">Read article →</div>
                 </a>
                 <a href="insights/jade-buyer-pitfalls" class="insight-card">
                     <div class="insight-kicker zh">避坑手册</div><div class="insight-kicker en">PITFALLS</div>
                     <div class="insight-title zh">新手收藏玉器容易遇到哪些问题？</div>
-                    <div class="insight-title en">What new jade collectors get wrong</div>
+                    <div class="insight-title en">5 Common Pitfalls When Buying Hetian Jade (and How to Spot Them)</div>
                     <div class="insight-desc zh">从「和田」二字说起，五种最常见的话术与破绽。</div>
-                    <div class="insight-desc en">From the word "Hetian" — five common lines and their tells.</div>
+                    <div class="insight-desc en">The word “Hetian” is a category, not a guarantee — five traps and the tells that expose them.</div>
                     <div class="insight-more zh">阅读文章 →</div><div class="insight-more en">Read article →</div>
                 </a>
                 <a href="insights/coin-casting-dating" class="insight-card">
                     <div class="insight-kicker zh">版别辨识</div><div class="insight-kicker en">COIN TYPES</div>
                     <div class="insight-title zh">古钱币的版别与辨识</div>
-                    <div class="insight-title en">Ancient coins: types and how to tell them apart</div>
+                    <div class="insight-title en">Identifying Ancient Chinese Coins: From Mould-Cast to Machine-Struck</div>
                     <div class="insight-desc zh">范铸、母钱翻砂、机制币：从铸法看版别与年代。</div>
-                    <div class="insight-desc en">Mould-cast, sand-cast, machine-struck — reading type through casting.</div>
+                    <div class="insight-desc en">Mould-cast, mother-coin sand casting and machine striking — reading date and type through the method.</div>
                     <div class="insight-more zh">阅读文章 →</div><div class="insight-more en">Read article →</div>
                 </a>
             </div>
@@ -2262,29 +2266,29 @@
         <section id="services">
             <div style="text-align:center;max-width:1080px;margin:0 auto;">
                 <h2 class="zh">为什么是古董圈？</h2>
-                <h2 class="en">Why the Antique Community?</h2>
+                <h2 class="en">A Decentralized Network Built for Serious Collectors</h2>
                 <p class="services-tagline"><span class="zh">发现 · 收藏 · 连接</span><span class="en">Discover · Collect · Connect</span></p>
                     <div class="how-grid">
                     <div class="how-card">
                         <div class="how-num">01</div>
                         <div class="how-title zh">每天都有新发现</div>
-                        <div class="how-title en">New discoveries every day.</div>
+                        <div class="how-title en">Curated Nanyang &amp; Asian Heirlooms</div>
                         <div class="how-desc zh">新藏品、新价格、新机会，持续更新。</div>
-                        <div class="how-desc en">New Entries, New Pricing, New Opportunities. Continuously Updated.</div>
+                        <div class="how-desc en">Every listing is manually reviewed before publication. From Straits Chinese porcelain to early dynastic bronzes, discover pieces with authentic regional provenance.</div>
                     </div>
                     <div class="how-card">
                         <div class="how-num">02</div>
                         <div class="how-title zh">直接连接真正的藏家</div>
-                        <div class="how-title en">Connect directly with genuine collectors.</div>
+                        <div class="how-title en">Direct Encrypted WhatsApp Access</div>
                         <div class="how-desc zh">不绕平台、不经过中间层，直接与藏家沟通；WhatsApp 加密直连，平台不留存对话。</div>
-                        <div class="how-desc en">No platform mediation, no middlemen. Encrypted WhatsApp lines straight to the collector — no conversation stored.</div>
+                        <div class="how-desc en">Bypass auction house markups and dealer layers. Message the collector directly via WhatsApp to request additional condition reports, high-res videos, or arrange a private viewing in Singapore.</div>
                     </div>
                     <div class="how-card">
                         <div class="how-num">03</div>
                         <div class="how-title zh">信息透明，自己判断</div>
-                        <div class="how-title en">Transparent information. Make your own judgment.</div>
+                        <div class="how-title en">Zero Commission &amp; Full Autonomy</div>
                         <div class="how-desc zh">价格由卖家设定，资料来自卖家；平台提供信息与发现，不替您做鉴定决定。上架藏品均经人工过目，宁少勿滥。</div>
-                        <div class="how-desc en">Prices and information come from sellers. The platform offers listings and discoveries and does not appraise on your behalf. Every listed piece is reviewed by hand — fewer, better.</div>
+                        <div class="how-desc en">Gudong.app operates strictly as a transparent discovery directory. We never hold funds, charge buyer’s premiums, or take commissions — leaving pricing, independent third-party appraisal, and settlement entirely between you and the seller.</div>
                     </div>
                 </div>
 
@@ -2424,7 +2428,7 @@
                 inp.placeholder = "搜索藏品 / Search —「官窑」「娘惹瓷」「高古玉」…";
                 inp.setAttribute('aria-label', '搜索藏品');
             } else {
-                inp.placeholder = "Search — \"imperial kiln\", \"Nyonya ware\", \"archaic jade\"…";
+                inp.placeholder = "Search by dynasty, kiln, or form (e.g., Kangxi Blue & White, Hetian Jade, Bronze Censer)...";
                 inp.setAttribute('aria-label', 'Search antiques');
             }
         }

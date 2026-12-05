@@ -4209,7 +4209,17 @@ window.gdSharePage = function () {
                 var d = String(b.date || '').localeCompare(String(a.date || ''));
                 return d !== 0 ? d : String(a.slug || '').localeCompare(String(b.slug || ''));
             });
-            grid.innerHTML = arts.slice(0, 4).map(function (a) {
+            var PIN = ['porcelain-marks', 'qing-porcelain-dating', 'jade-buyer-pitfalls', 'coin-casting-dating'];
+            var picked = [];
+            PIN.forEach(function (slug) {
+                for (var i = 0; i < arts.length; i++) {
+                    if (arts[i].slug === slug) { picked.push(arts[i]); return; }
+                }
+            });
+            arts.forEach(function (a) {
+                if (picked.length < 4 && picked.indexOf(a) === -1) picked.push(a);
+            });
+            grid.innerHTML = picked.slice(0, 4).map(function (a) {
                 var k = pair(a.kicker), t = pair(a.title), s = pair(a.desc);
                 return '<a class="insight-card" href="insights/' + esc(a.slug) + '">' +
                     '<div class="insight-kicker zh">' + k.zh + '</div><div class="insight-kicker en">' + k.en + '</div>' +

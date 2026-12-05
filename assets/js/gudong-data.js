@@ -35,6 +35,11 @@
     '\u6742\u9879': 'misc', 'misc': 'misc', 'miscellaneous': 'misc', 'other': 'misc',
     '\u94dc\u5668': 'bronze', 'bronze': 'bronze', 'bronzeware': 'bronze'
   };
+  var CAT_EN = {
+    porcelain: 'Porcelain', jade: 'Jade', coins: 'Coins',
+    paintings: 'Paintings & Calligraphy', bronze: 'Bronzes', misc: 'Miscellaneous'
+  };
+  function catEn(c) { return CAT_EN[catKey(c)] || String(c == null ? '' : c); }
   function catKey(c) {
     var v = String(c == null ? '' : c).trim().toLowerCase();
     if (v === 'all' || v === '') return 'all';
@@ -356,7 +361,7 @@
         return '<a href="' + itemHref(f) + '" class="item-card"' + attrs + '>' + img +
           '<div class="price-tag zh">' + esc(p.zh) + '</div><div class="price-tag en">' + esc(p.en) + '</div></a>';
       }
-      var metaZh = [f.era_zh, f.category].filter(Boolean).join(' \u00b7 '), metaEn = [f.era_en, f.category].filter(Boolean).join(' \u00b7 ');
+      var metaZh = [f.era_zh, f.category].filter(Boolean).join(' \u00b7 '), metaEn = [f.era_en, catEn(f.category)].filter(Boolean).join(' \u00b7 ');
       return '<a href="' + itemHref(f) + '" class="item-card"' + attrs + '>' +
         '<div class="item-image">' + img + '</div><div class="item-body">' +
         '<div class="item-title zh">' + esc(f.title_zh) + '</div><div class="item-title en">' + esc(f.title_en) + '</div>' +

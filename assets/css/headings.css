@@ -1,0 +1,13 @@
+/* 语义化标题层级（h2 板块 / h3 卡片名），保持原有视觉不变。
+   全部用 :where() 把优先级压到 0：页面里已有的 .title / .cat-name / .insight-title /
+   .item-title 规则（字号、字重、间距）照旧生效，这里只清掉 h2/h3 的浏览器默认外边距。 */
+:where(.section-head2 h2) { margin: 0; }
+
+:where(h3.item-title, h3.insight-title, h3.cat-name, h3.tool-name, h3.gallery-title) {
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  display: block;
+}

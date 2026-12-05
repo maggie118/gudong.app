@@ -4328,6 +4328,6 @@ window.gdSharePage = function () {
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6bcfc6eb5935403fa5b1c5d59cff3b47"}'></script><!-- End Cloudflare Web Analytics -->
-<script>/* 空状态文案改为运行时注入，静态 HTML 里不留「暂无匹配藏品」，避免被抓走当成首屏结论 */(function(){var a=document.getElementById("noResult"),b=document.getElementById("noResultEn");if(a&&!a.textContent.trim())a.textContent="\u6682\u65e0\u5339\u914d\u85cf\u54c1";if(b&&!b.textContent.trim())b.textContent="No items found";})();</script>
+<script>/* empty-state copy is injected at runtime so the raw HTML never ships a "no items" sentence */(function(){var a=document.getElementById("noResult"),b=document.getElementById("noResultEn");if(a&&!a.textContent.trim())a.textContent="\u6682\u65e0\u5339\u914d\u85cf\u54c1";if(b&&!b.textContent.trim())b.textContent="No items found";})();</script>
 </body>
 </html>

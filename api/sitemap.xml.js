@@ -72,6 +72,8 @@ const STATIC = [
     // 2026-11-30 第五批长尾文章（新加坡/东南亚/欧美）
     'hongmu-table-value-singapore','chu-dau-vs-jingdezhen','chinese-export-porcelain-europe',
   ].map(slug => ({ loc: `/insights/${slug}`, lastmod: LAUNCH })),
+  // 2026-12-06 辨伪笔记（配合 Facebook 讨论帖，承接站外流量）
+  { loc: '/insights/dongson-bronze-figure-authenticity', lastmod: '2026-12-06' },
 ];
 
 // ---------- Read the SSG snapshot for live item URLs ----------

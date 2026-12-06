@@ -6,6 +6,7 @@
     { "path": "/api/trigger-rebuild", "schedule": "0 8 * * *" }
   ],
   "redirects": [
+    { "source": "/insights/four-arm-guanyin-bronze-note", "destination": "/items/item-limck-01", "permanent": true },
     { "source": "/insights/dongson-bronze-figure-authenticity", "destination": "/items/item-limck-04", "permanent": true },
     { "source": "/templates/(.*)", "destination": "/_not_found", "permanent": true }
   ],

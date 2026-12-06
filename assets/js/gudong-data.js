@@ -349,8 +349,12 @@
     diag.page = o.page || ('categories/' + key);
     var keep = [].slice.call(listEl.querySelectorAll('#noResult,#noResultEn'));
     var tag = o.style === 'tag';
+    /* 2026-12-06：类目页已由 scripts/build-category-pages.js 预渲染静态卡片，
+       此时不再放骨架屏，也不在数据回来相同数量时清空重绘（避免闪现 + 白屏）。 */
+    var prerendered = listEl.getAttribute('data-prerendered') === '1';
+    var preCount = prerendered ? listEl.querySelectorAll('.item-card').length : 0;
 
-    skeleton(listEl, 4, tag ? 'aspect-ratio:1/1' : 'height:260px');
+    if (!prerendered) skeleton(listEl, 4, tag ? 'aspect-ratio:1/1' : 'height:260px');
 
     function cardHtml(f) {
       var kw = [f.title_zh, f.title_en, f.era_zh, f.era_en, f.category].filter(Boolean).join(' ');
@@ -374,6 +378,11 @@
       var all = dedupe([].concat(r.data.newListing, r.data.todayFinds, r.data.editorPicks));
       var items = key === 'all' ? all : all.filter(function (f) { return catKey(f.category) === key; });
       listEl.removeAttribute('aria-busy');
+      if (prerendered && items.length === preCount) {
+        renderDebug('category ' + o.cat + ': prerendered ' + preCount + ' / total ' + all.length);
+        try { document.dispatchEvent(new CustomEvent('gd:rendered', { detail: { count: items.length } })); } catch (e) {}
+        return;
+      }
       listEl.innerHTML = items.length ? items.map(cardHtml).join('')
         : emptyHtml('\u8be5\u54c1\u7c7b\u6682\u65e0\u85cf\u54c1\uff0c\u6b22\u8fce\u5356\u5bb6\u5165\u9a7b\u53d1\u5e03',
                     'No listings in this category yet');
@@ -381,7 +390,9 @@
       renderDebug('category ' + o.cat + ': ' + items.length + ' / total ' + all.length);
       try { document.dispatchEvent(new CustomEvent('gd:rendered', { detail: { count: items.length } })); } catch (e) {}
     }).catch(function () {
-      listEl.removeAttribute('aria-busy'); listEl.innerHTML = errorHtml();
+      listEl.removeAttribute('aria-busy');
+      if (prerendered) return;
+      listEl.innerHTML = errorHtml();
       keep.forEach(function (n) { listEl.appendChild(n); });
     });
   }

@@ -3,8 +3,9 @@
   "private": true,
   "version": "1.0.0",
   "scripts": {
-    "build": "node scripts/build-insights-index.js && node scripts/refresh-listings.js && node scripts/gen-finds-reason.js && node scripts/prerender-home.js && node scripts/build-item-pages.js --force && node scripts/inject-item-note-links.js && node scripts/normalize-founder-seats.js && node scripts/build-sellers.js",
-    "note:new": "node scripts/build-item-note.js"
+    "build": "node scripts/build-insights-index.js && node scripts/refresh-listings.js && node scripts/gen-finds-reason.js && node scripts/prerender-home.js && node scripts/build-item-pages.js --force && node scripts/inject-item-note-links.js && node scripts/build-category-pages.js && node scripts/normalize-founder-seats.js && node scripts/build-sellers.js",
+    "note:new": "node scripts/build-item-note.js",
+    "cat:build": "node scripts/build-category-pages.js"
   },
   "dependencies": {
     "qrcode": "^1.5.4",

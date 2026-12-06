@@ -106,7 +106,7 @@ const before = html;
 html = html.replace(/(<div class="finds-grid" id="todayFindsGrid">)[\s\S]*?(<\/div>\s*<div class="finds-more">)/, (m, a, b) => `${a}${finds.map(findsCard).join('')}\n            ${b}`);
 html = html.replace(/(<div class="goods-list" id="itemList">)[\s\S]*?(<\/div>\s*<div id="noResult")/, (m, a, b) => `${a}${recent.map(itemCard).join('')}\n            ${b}`);
 
-html = html.replace(/<div class="intel-stats" id="intelStats" hidden>/, '<div class="intel-stats" id="intelStats">');
+html = html.replace(/<div class="intel-stats" id="intelStats"[^>]*>/, '<div class="intel-stats" id="intelStats" data-prerendered="1">');
 html = html.replace(/(<b id="statToday">)[^<]*(<\/b>)/, (m, a, b) => `${a}${statToday}${b}`);
 html = html.replace(/(<b id="statWeek">)[^<]*(<\/b>)/, (m, a, b) => `${a}${statWeek}${b}`);
 html = html.replace(/(<b id="statTotal">)[^<]*(<\/b>)/, (m, a, b) => `${a}${statTotal}${b}`);
@@ -119,30 +119,58 @@ if (html === before) {
   console.log(`prerender-home: today ${finds.length} / recent ${recent.length} / live ${statTotal} / sellers ${statSellers}`);
 }
 
-/* ---------- collection.html：给爬虫/AI 一份纯文本藏品清单（视觉上隐藏） ---------- */
+/* ---------- collection.html：把全部藏品写成「可见」的静态卡片 ----------
+ * 2026-12-06：以前是把清单塞进一个视觉隐藏的 div 给爬虫看，容易被判定为隐藏文本；
+ * 现在直接渲染成和 JS 一模一样的卡片，爬虫与用户看到的是同一份内容。
+ * 前端 gudong-data.js 加载成功后会原样重渲染，失败则保留这份静态兜底。
+ */
+function colCard(f) {
+  const p = price(f);
+  const priceStr = p.enquiry ? '私聊询价' : p.text;
+  const priceEn = p.enquiry ? 'Enquire' : p.text;
+  return `
+              <a href="/items/${encodeURIComponent(f.item_id)}" class="item-card" data-cat="${catKey(f.category)}">
+                <div class="item-image">
+                  <img src="${img(f)}" alt="${esc(f.title_zh)} ${esc(f.title_en)} - Chinese antiques Singapore" loading="lazy" decoding="async">
+                </div>
+                <div class="item-body">
+                  <div class="item-title zh">${esc(f.title_zh || f.title_en)}</div>
+                  <div class="item-title en">${esc(f.title_en || f.title_zh)}</div>
+                  <div class="item-meta zh">${esc(f.era_zh || '年代待考')} · ${esc(f.category || '')}</div>
+                  <div class="item-meta en">${esc(f.category || '')} · ${esc(f.era_en || f.era_zh || '')}</div>
+                  <div class="item-cta zh">${esc(priceStr)}</div>
+                  <div class="item-cta en">${esc(priceEn)}</div>
+                </div>
+              </a>`;
+}
+
 const COL = path.join(ROOT, 'collection.html');
-const START = '<!-- gd-static-list:start -->';
-const END = '<!-- gd-static-list:end -->';
-const listHtml =
-  `<div class="gd-static-list" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">` +
-  `<h2>全部藏品 All listings (${all.length})</h2><ul>` +
-  byDate
-    .map(
-      (f) =>
-        `<li><a href="/items/${encodeURIComponent(f.item_id)}">${esc(f.title_zh)} / ${esc(f.title_en)}</a>` +
-        ` — ${esc(f.era_zh || '')} ${esc(f.category || '')} ${f.fixed_price ? 'S$' + Number(f.fixed_price).toLocaleString('en-SG') : '私聊询价 Enquire'}</li>`
-    )
-    .join('') +
-  `</ul></div>`;
+const CS = '<!-- gd-cards:start -->';
+const CE = '<!-- gd-cards:end -->';
+const OLD_START = '<!-- gd-static-list:start -->';
+const OLD_END = '<!-- gd-static-list:end -->';
+const cardsHtml = `${CS}${byDate.map(colCard).join('')}${CE}`;
 
 let col = fs.readFileSync(COL, 'utf8');
 const colBefore = col;
-if (col.includes(START) && col.includes(END)) {
-  col = col.replace(new RegExp(START + '[\\s\\S]*?' + END), START + listHtml + END);
-} else {
-  col = col.replace('<div class="col-grid" id="allItemsGrid"></div>', `<div class="col-grid" id="allItemsGrid"></div>\n${START}${listHtml}${END}`);
+
+// 清掉旧版隐藏清单
+if (col.includes(OLD_START) && col.includes(OLD_END)) {
+  col = col.replace(new RegExp('\\s*' + OLD_START + '[\\s\\S]*?' + OLD_END), '');
 }
+
+if (col.includes(CS) && col.includes(CE)) {
+  col = col.replace(new RegExp(CS + '[\\s\\S]*?' + CE), () => cardsHtml);
+} else if (col.includes('<div class="col-grid" id="allItemsGrid"></div>')) {
+  col = col.replace('<div class="col-grid" id="allItemsGrid"></div>', `<div class="col-grid" id="allItemsGrid">${cardsHtml}</div>`);
+} else {
+  // 兜底：往空网格标签里塞
+  col = col.replace(/<div class="col-grid" id="allItemsGrid">([\s\S]*?)<\/div>/, (m, inner) => `<div class="col-grid" id="allItemsGrid">${cardsHtml}</div>`);
+}
+
 if (col !== colBefore) {
   fs.writeFileSync(COL, col);
-  console.log(`prerender-home: collection static list ${all.length} items`);
+  console.log(`prerender-home: collection static cards ${byDate.length} items`);
+} else {
+  console.log('prerender-home: collection no change');
 }

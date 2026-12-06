@@ -2211,7 +2211,7 @@
             </div>
 
             <!-- 实时数据概览：全部来自当前在售数据实时计算，无数据时整块隐藏 -->
-            <div class="intel-stats" id="intelStats">
+            <div class="intel-stats" id="intelStats" data-prerendered="1">
                 <span class="is-item"><span class="is-k zh">今日</span><span class="is-k en">Today</span><b id="statToday">0</b></span>
                 <span class="is-item"><span class="is-k zh">本周</span><span class="is-k en">This week</span><b id="statWeek">0</b></span>
                 <span class="is-item"><span class="is-k zh">在售</span><span class="is-k en">Live</span><b id="statTotal">55</b></span>
@@ -3172,10 +3172,17 @@
             }).join('');
         }
 
+        // 首屏已有服务端预渲染的真实卡片时，绝不覆盖成骨架屏 / 错误态 / 演示数据
+        function hasPrerenderedCards(id) {
+            const el = document.getElementById(id);
+            return !!(el && el.querySelector('.item-card, .finds-card'));
+        }
+
         function showSkeleton() {
             const fill = (id, n, cls) => {
                 const el = document.getElementById(id);
                 if (!el) return;
+                if (hasPrerenderedCards(id)) return;
                 el.setAttribute('aria-busy', 'true');
                 el.innerHTML = Array(n).fill('<div class="skeleton-card ' + cls + '"></div>').join('');
             };
@@ -3189,7 +3196,10 @@
             const html = `<div class="load-error-tip"><span class="zh">${msgZh}</span><span class="en">${msgEn}</span></div>`;
             ['todayFindsGrid', 'itemList'].forEach(id => {
                 const el = document.getElementById(id);
-                if (el) { el.removeAttribute('aria-busy'); el.innerHTML = html; }
+                if (!el) return;
+                el.removeAttribute('aria-busy');
+                if (hasPrerenderedCards(id)) return; // 保留预渲染的真实藏品，不显示错误占位
+                el.innerHTML = html;
             });
         }
 
@@ -3352,7 +3362,7 @@
                 list.removeAttribute('aria-busy');
                 if (data.newListing.length) {
                     renderCards('itemList', data.newListing);
-                } else {
+                } else if (!hasPrerenderedCards('itemList')) {
                     list.innerHTML = '<div class="no-result" style="grid-column:1/-1;padding:2rem 1rem;"><span class="zh">暂无藏品，敬请期待</span><span class="en">No listings yet — please check back soon</span></div>';
                 }
             }
@@ -3401,7 +3411,9 @@
             const board = document.getElementById('intelLiveboard');
             // 接口与快照均不可用（演示数据）→ 不展示任何“实时”内容
             if (source === 'demo' || !allItems.length) {
-                if (statsBox) statsBox.hidden = true;
+                // 预渲染兜底：HTML 里已写死真实统计的，保留不清零、不隐藏
+                if (statsBox && statsBox.dataset.prerendered === '1') statsBox.hidden = false;
+                else if (statsBox) statsBox.hidden = true;
                 if (board) board.hidden = true;
                 return;
             }
@@ -3679,7 +3691,8 @@
                 const data = normalizePayload(DEMO_PAYLOAD);
                 diag.source = 'demo';
                 diag.payloadKeys = ['todayFinds', 'newListing'];
-                applyListingData(data);
+                // 预渲染卡片在页面上时，宁可保留真实藏品快照，也不要用演示数据顶替
+                if (!hasPrerenderedCards('itemList')) applyListingData(data);
             } catch (e3) {
                 diag.source = 'none';
                 diag.errors.push('demo：' + e3.message);

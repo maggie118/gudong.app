@@ -155,7 +155,7 @@ function structuredOffer(item, id) {
   }
   const lo = priceNumber(item.price_min), hi = priceNumber(item.price_max);
   if (lo && hi && lo !== hi) {
-    return { '@type': 'AggregateOffer', lowPrice: String(lo), highPrice: String(hi), priceCurrency: 'SGD', offerCount: 1, url };
+    return { '@type': 'AggregateOffer', lowPrice: String(lo), highPrice: String(hi), priceCurrency: 'SGD', offerCount: 1, availability: 'https://schema.org/InStock', url };
   }
   if (lo) return { '@type': 'Offer', price: String(lo), priceCurrency: 'SGD', availability: 'https://schema.org/InStock', url };
   if (fixed) return { '@type': 'Offer', price: String(fixed), priceCurrency: 'SGD', availability: 'https://schema.org/InStock', url };
@@ -269,6 +269,28 @@ function build(item, sellers, seats, template) {
 
   // 2) 先用正则整段替换 head 里的 title / description / og / twitter / JSON-LD，
   //    再把正文里的简体标题替换掉（顺序反了会让长句中的标题先被替换，导致整段匹配失败）
+  // 2026-12-06 按价格分流的结构化数据：
+  //   有价（一口价 / 区间价）→ Product + Offer / AggregateOffer，才有机会出价格富媒体
+  //   私聊询价 → CreativeWork（Product 缺 offers 会被 Search Console 判严重问题）
+  const offer = structuredOffer(item, id);
+  const ldCore = {
+    name: `${titleZh} / ${titleEn}`,
+    image: (imagesOf(item).length ? imagesOf(item) : [mainImg].filter(Boolean)).map((f) => `${SITE}/assets/images/${String(f).replace(/^\/+/, '')}`),
+    url: `${SITE}/items/${id}`,
+    description: `${titleZh} / ${titleEn}. Seller-provided listing; advisory reference only. Gudong.app does not authenticate the item or handle the transaction.`,
+    inLanguage: ['zh-SG', 'en-SG']
+  };
+  const ldData = offer
+    ? Object.assign({ '@context': 'https://schema.org', '@type': 'Product' }, ldCore, {
+        category: catZh || catEn,
+        itemCondition: 'https://schema.org/UsedCondition',
+        offers: Object.assign({}, offer, {
+          priceValidUntil: String(item.expiry_date || '').slice(0, 10) || undefined,
+          seller: { '@type': 'Organization', name: sellerEn || sellerZh }
+        })
+      }, eraZh ? { additionalProperty: [{ '@type': 'PropertyValue', name: 'Period / 年代', value: eraZh }] } : {})
+    : Object.assign({ '@context': 'https://schema.org', '@type': 'CreativeWork' }, ldCore);
+
   const headRules = [
     [/<title>[\s\S]*?<\/title>/, `<title>${esc(pageTitle)}</title>`],
     [/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(descZh)}">`],
@@ -277,15 +299,7 @@ function build(item, sellers, seats, template) {
     [/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(descZh)}">`],
     [/<meta name="twitter:title" content="[^"]*">/, `<meta name="twitter:title" content="${esc(`${ogTitle} | Gudong.app`)}">`],
     [/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${esc(descZh)}">`],
-    [/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(Object.assign({
-      '@context': 'https://schema.org',
-      '@type': 'CreativeWork',
-      name: `${titleZh} / ${titleEn}`,
-      image: mainUrl,
-      url: `${SITE}/items/${id}`,
-      description: `${titleZh} / ${titleEn}. Seller-provided listing; advisory reference only. Gudong.app does not authenticate the item or handle the transaction.`,
-      inLanguage: ['zh-SG', 'en-SG']
-    }))}</script>`]
+    [/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(ldData).replace(/</g, '\\u003c')}</script>`]
   ];
   headRules.forEach(([re, rep]) => {
     if (!re.test(html)) { stats.missing.push(re.source.slice(0, 40)); return; }

@@ -120,7 +120,7 @@ const CONTENT = {
         aen: 'No. Most certificates only establish material — whether it is nephrite and whether it has been treated — not the period. Dating needs workmanship, alteration, form and comparison material.'
       }
     ],
-    links: [['/antiques', '古董入门：分类与品相'], ['/collection', '全部在售藏品']]
+    links: [['/jade', '玉器鉴别指南：玉质、刀工、沁色'], ['/antiques', '古董入门：分类与品相'], ['/collection', '全部在售藏品']]
   },
   bronze: {
     h2zh: '铜器怎么看：锈色、皮壳、铸造痕迹',

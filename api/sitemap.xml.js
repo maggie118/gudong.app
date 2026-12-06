@@ -79,7 +79,7 @@ const STATIC = [
   { loc: '/antiques', lastmod: '2026-12-06' },
   { loc: '/chinese-porcelain', lastmod: '2026-12-06' },
   { loc: '/blue-and-white', lastmod: '2026-12-06' },
-  { loc: '/insights/four-arm-guanyin-bronze-note', lastmod: '2026-12-06' },
+  { loc: '/jade', lastmod: '2026-12-06' },
 ];
 
 // ---------- Read the SSG snapshot for live item URLs ----------

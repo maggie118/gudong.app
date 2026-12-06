@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+  :root{
+    --cream:#F7F3EC; --ink:#211F1B; --gold:#B08A3E; --brown:#6B4423; --mute:#6F6759;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{width:1080px;height:1920px;overflow:hidden;}
+  body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:var(--cream);color:var(--ink);}
+  .slide{position:fixed;left:0;top:0;width:1080px;height:1920px;display:none;}
+  .slide.on{display:block;}
+  .kicker{font-size:26px;letter-spacing:.32em;color:var(--gold);font-weight:700;}
+  .rule{height:1px;background:linear-gradient(90deg,var(--gold),rgba(176,138,62,0));margin:26px 0 40px;}
+  .pad{position:absolute;left:96px;right:96px;}
+
+  /* ---------- 1 hook ---------- */
+  #s1{background:#141110;}#s1 .bg{position:absolute;inset:0;background:url('file:///C:/Users/Eastw%20Engineering/Documents/Gudong/assets/images/lim-kw/item-lim-15.jpg') center 42%/cover no-repeat;}
+  #s1 .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,14,.96) 0%,rgba(20,17,14,.35) 30%,rgba(20,17,14,.82) 78%,rgba(20,17,14,.95) 100%);}
+  #s1 .top{top:215px;color:#F3E8D6;font-size:24px;letter-spacing:.3em;}
+  #s1 .bottom{bottom:150px;color:#fff;}
+  #s1 h1{font-size:104px;line-height:1.22;font-weight:800;letter-spacing:.01em;}
+  #s1 h1 em{font-style:normal;color:#E7C77E;}
+  #s1 .sub{margin-top:34px;font-size:38px;line-height:1.6;color:#EAE1D2;font-weight:400;}
+
+  /* ---------- 2 mode ---------- */
+  #s2 .head{top:120px;}
+  #s2 h2{font-size:78px;line-height:1.28;font-weight:800;}
+  #s2 h2 em{font-style:normal;color:var(--brown);}
+  #s2 .shot{position:absolute;left:60px;right:60px;top:540px;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(60,40,20,.18);border:1px solid #E6DCC8;}
+  #s2 .shot img{width:100%;display:block;}
+  #s2 .cap{position:absolute;left:96px;right:96px;bottom:330px;font-size:40px;line-height:1.55;color:var(--ink);}
+  #s2 .tags{position:absolute;left:96px;right:96px;bottom:240px;font-size:26px;letter-spacing:.12em;color:var(--gold);font-weight:700;}
+
+  /* ---------- 3 price ---------- */
+  #s3 .head{top:120px;}
+  #s3 h2{font-size:76px;font-weight:800;line-height:1.3;}
+  #s3 .cards{position:absolute;left:80px;right:80px;top:470px;display:flex;gap:34px;}
+  .card{flex:1;background:#fff;border:1px solid #E7DCC6;border-radius:22px;padding:56px 40px 46px;box-shadow:0 22px 48px rgba(80,55,25,.10);}
+  .card .lab{font-size:26px;letter-spacing:.2em;color:var(--gold);font-weight:700;}
+  .card .name{margin-top:22px;font-size:40px;font-weight:800;}
+  .card .price{margin-top:26px;font-size:92px;font-weight:800;letter-spacing:-.02em;}
+  .card .price span{font-size:40px;font-weight:700;margin-right:6px;}
+  .card .unit{margin-top:8px;font-size:28px;color:var(--mute);}
+  .card .full{margin-top:18px;font-size:26px;color:#9A8E78;}
+  .card ul{margin-top:30px;border-top:1px solid #EFE6D4;padding-top:26px;list-style:none;}
+  .card li{font-size:27px;line-height:1.65;color:#3C372F;padding-left:26px;position:relative;margin-bottom:10px;}
+  .card li:before{content:"·";position:absolute;left:6px;color:var(--gold);font-weight:800;}
+  .hot{background:linear-gradient(180deg,#FFFDF8,#FBF6EB);border-color:#D9C39A;}
+  #s3 .foot{position:absolute;left:96px;right:96px;bottom:400px;font-size:30px;color:var(--mute);line-height:1.6;}
+
+  /* ---------- 4 gallery ---------- */
+  #s4 .head{top:110px;}
+  #s4 h2{font-size:74px;font-weight:800;line-height:1.3;}
+  #s4 .shot{position:absolute;left:96px;right:96px;top:430px;border-radius:18px;overflow:hidden;border:1px solid #E6DCC8;box-shadow:0 28px 56px rgba(60,40,20,.16);}
+  #s4 .shot img{width:100%;display:block;}
+  #s4 .cap{position:absolute;left:96px;right:96px;bottom:470px;font-size:38px;line-height:1.6;}
+
+  /* ---------- 5 end ---------- */
+  #s5{background-color:#221F1A;background-image:linear-gradient(160deg,#221F1A 0%,#33291F 60%,#4A3524 100%);color:#F7F1E6;}
+  #s5 .mid{position:absolute;left:96px;right:96px;top:560px;}
+  #s5 .brand{font-size:96px;font-weight:800;letter-spacing:.06em;}
+  #s5 .dom{margin-top:26px;font-size:52px;color:#E7C77E;letter-spacing:.04em;}
+  #s5 .line{margin-top:48px;font-size:34px;line-height:1.9;color:#E8DFCE;}
+  #s5 .fine{position:absolute;left:96px;right:96px;bottom:150px;font-size:24px;line-height:1.8;color:#B7A78C;letter-spacing:.04em;}
+  #s5 .seal{position:absolute;top:180px;left:96px;width:120px;height:120px;border:2px solid #B08A3E;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;color:#E7C77E;font-weight:700;letter-spacing:.1em;}
+</style>
+</head>
+<body>
+
+<section class="slide" id="s1">
+  <div class="bg"></div><div class="veil"></div>
+  <div class="pad top">GUDONG · 圈 内 实 话</div>
+  <div class="pad bottom">
+    <h1>成交了，<br>还要被<em>抽走一截</em>。</h1>
+    <div class="sub">出货最肉疼的，不是没买家。</div>
+  </div>
+</section>
+
+<section class="slide" id="s2">
+  <div class="pad head">
+    <div class="kicker">模 式</div>
+    <div class="rule"></div>
+    <h2>平台<em>不经手交易</em>，<br>也不收佣金。</h2>
+  </div>
+  <div class="shot"><img src="file:///C:/Users/Eastw%20Engineering/Documents/Gudong/social/tiktok01/pricing-crop.png"></div>
+  <div class="cap">买家点了 WhatsApp，<br>对面就是藏家本人。</div>
+  <div class="tags">NO COMMISSION　·　DIRECT WHATSAPP</div>
+</section>
+
+<section class="slide" id="s3">
+  <div class="pad head">
+    <div class="kicker">两 档 · 先 锋 藏 家 第 二 批 50 位</div>
+    <div class="rule"></div>
+    <h2>一件，或者一间。</h2>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <div class="lab">单 件</div>
+      <div class="name">精品展示</div>
+      <div class="price"><span>S$</span>128</div>
+      <div class="unit">/ 件 · 展示 1 年</div>
+      <div class="full">正式价 S$188</div>
+      <ul><li>最多 5 张图，含优化</li><li>编辑代写标题与描述</li><li>3 个工作日上架</li></ul>
+    </div>
+    <div class="card hot">
+      <div class="lab">专 属 主 页</div>
+      <div class="name">私家藏馆</div>
+      <div class="price"><span>S$</span>588</div>
+      <div class="unit">/ 年 · 最多 10 件</div>
+      <div class="full">正式价 S$888</div>
+      <ul><li>专属网址 + 分享 QR</li><li>每件独立专业页面</li><li>超出 10 件按件加购</li></ul>
+    </div>
+  </div>
+  <div class="foot">同样 10 件一件一件上，要 S$1,280。</div>
+</section>
+
+<section class="slide" id="s4">
+  <div class="pad head">
+    <div class="kicker">样 板</div>
+    <div class="rule"></div>
+    <h2>一个网址，<br>就是一间自己的小馆。</h2>
+  </div>
+  <div class="shot"><img src="file:///C:/Users/Eastw%20Engineering/Documents/Gudong/social/tiktok01/sellers-crop.png"></div>
+  <div class="cap">年代、尺寸、款识、来源排清楚，<br>连堂号故事也在里面。</div>
+</section>
+
+<section class="slide" id="s5">
+  <div class="seal">古 董 圈</div>
+  <div class="pad mid">
+    <div class="brand">古董圈 GUDONG</div>
+    <div class="dom">gudong.app</div>
+    <div class="line">不经手交易 · 不收佣金<br>买家直接 WhatsApp 找藏家</div>
+  </div>
+  <div class="pad fine">先锋藏家 · 第二批 50 位　|　早鸟价至 2026 年 12 月 31 日<br>单件 S$128／件（正式 188）· 专属主页 S$588／年（正式 888）</div>
+</section>
+
+<script>
+  var n = (location.hash || '#1').replace('#','');
+  document.getElementById('s'+n).classList.add('on');
+  document.body.style.background = (n==='1')?'#141110':(n==='5')?'#221F1A':'#F7F3EC';
+</script>
+</body>
+</html>
+
+
+
+
+

@@ -75,6 +75,10 @@ const STATIC = [
   // 2026-12-06 辨伪笔记（配合 Facebook 讨论帖，承接站外流量）
   { loc: '/insights/dongson-bronze-figure-authenticity', lastmod: '2026-12-06' },
   // gd-note:auto —— 由 scripts/build-item-note.js 自动追加，勿手改此段
+  // gd-hub:auto
+  { loc: '/antiques', lastmod: '2026-12-06' },
+  { loc: '/chinese-porcelain', lastmod: '2026-12-06' },
+  { loc: '/blue-and-white', lastmod: '2026-12-06' },
   { loc: '/insights/four-arm-guanyin-bronze-note', lastmod: '2026-12-06' },
 ];
 

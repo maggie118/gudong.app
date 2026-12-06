@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-SG" data-lang="zh">
+<head>
+    <script id="gd-lang-init">(function(){var d=document.documentElement,l=null;try{l=localStorage.getItem('gudong_lang')}catch(e){}if(l!=='en'&&l!=='zh'){l='zh'}d.setAttribute('data-lang',l);d.lang=(l==='zh')?'zh-SG':'en-SG';function syncBody(){if(!document.body)return;document.body.setAttribute('data-lang',d.getAttribute('data-lang')||l);}if(document.body)syncBody();document.addEventListener('DOMContentLoaded',function(){syncBody();});})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>{{TITLE}}</title>
+    <link rel="canonical" href="https://www.gudong.app/insights/{{SLUG}}">
+
+    <meta name="description" content="{{META_DESC}}">
+    <meta name="keywords" content="{{KEYWORDS}}">
+
+    <meta property="og:site_name" content="古董圈 Gudong.app">
+    <meta property="og:title" content="{{OG_TITLE}}">
+    <meta property="og:description" content="{{OG_DESC}}">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.gudong.app/insights/{{SLUG}}">
+    <meta property="og:image" content="{{OG_IMAGE}}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{OG_TITLE}}">
+    <meta name="twitter:description" content="{{OG_DESC}}">
+    <meta name="twitter:image" content="{{OG_IMAGE}}">
+
+    <script type="application/ld+json">{{JSONLD}}</script>
+
+    <link rel="manifest" href="../manifest.json">
+    <meta name="theme-color" content="#8A5A3B">
+    <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon-180x180.png" sizes="180x180">
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F2EC;--surface:#FFFFFF;--border:#E4DED5;--primary:#8A5A3B;--primary-dark:#68432D;
+  --primary-light:#F1E8DF;--text:#25221E;--text2:#5C564F;--muted:#A49D94;--gold:#B08A45;
+  --serif:"Playfair Display","Noto Serif SC","Songti SC",Georgia,serif;
+  --sans:"Inter","PingFang SC","Microsoft YaHei",Helvetica,Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:var(--primary-dark)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{background:var(--surface);border-bottom:1px solid var(--border)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:14px 20px;max-width:1080px}
+.brand{font-family:var(--serif);font-size:1.05rem;letter-spacing:.04em;color:var(--text);text-decoration:none}
+.brand small{display:block;font-family:var(--sans);font-size:.68rem;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.navlinks{display:flex;gap:1.1rem;font-size:.82rem}
+.navlinks a{text-decoration:none;color:var(--text2)}
+.navlinks a:hover{color:var(--primary)}
+main{padding:2.6rem 0 3.4rem}
+.eyebrow{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.9rem}
+h1{font-family:var(--serif);font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.35;margin-bottom:.9rem}
+.lede{font-size:1.02rem;color:var(--text2);margin-bottom:1.6rem}
+.meta{font-size:.76rem;color:var(--muted);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:.7rem 0;margin-bottom:1.8rem}
+h2{font-family:var(--serif);font-size:1.18rem;margin:2.2rem 0 .8rem;padding-top:.4rem;border-top:1px solid var(--border)}
+h3{font-family:var(--serif);font-size:1rem;margin:1.4rem 0 .4rem}
+p{margin-bottom:1.05rem}
+ul,ol{margin:0 0 1.05rem 1.2rem}
+li{margin-bottom:.45rem}
+figure{margin:1.5rem 0}
+figure img{width:100%;height:auto;display:block;border-radius:4px;background:var(--surface)}
+figcaption{font-size:.76rem;color:var(--muted);margin-top:.5rem;line-height:1.7}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:600px){.grid2{grid-template-columns:1fr}.navlinks{display:none}}
+.facts{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:.4rem 1.1rem;margin:1.4rem 0}
+.facts dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem;margin:.7rem 0;font-size:.9rem}
+.facts dt{color:var(--muted)}
+.facts dd{color:var(--text)}
+.note{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:6px;padding:1rem 1.1rem;margin:1.4rem 0;font-size:.93rem;color:var(--text2)}
+.choices{list-style:none;margin:1rem 0 1.2rem;padding:0}
+.choices li{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:.8rem 1rem;margin-bottom:.6rem;font-size:.95rem}
+.choices b{font-family:var(--serif);color:var(--primary-dark)}
+.cta{background:var(--primary-light);border-radius:10px;padding:1.3rem 1.2rem;margin:2rem 0}
+.cta p{margin-bottom:.8rem;font-size:.95rem}
+.btn{display:inline-block;background:var(--primary);color:#fff;text-decoration:none;padding:.7rem 1.2rem;border-radius:8px;font-size:.88rem;margin:.2rem .4rem .2rem 0}
+.btn.ghost{background:transparent;color:var(--primary-dark);border:1px solid var(--primary)}
+.en-block{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.2rem .6rem;margin-top:2.4rem}
+.en-block h2{border-top:0;margin-top:0;padding-top:0}
+.en-block p,.en-block li{font-size:.92rem;color:var(--text2)}
+footer.site{background:var(--surface);border-top:1px solid var(--border);padding:2rem 0;font-size:.78rem;color:var(--text2)}
+footer.site .wrap{max-width:760px}
+footer.site p{margin-bottom:.6rem}
+.disc{font-size:.72rem;color:var(--muted);line-height:1.7}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">古董圈 GUDONG<small>gudong.app · Singapore</small></a>
+    <nav class="navlinks">
+      <a href="/collection">藏品库</a>
+      <a href="/insights">收藏知识</a>
+      <a href="/items/{{ITEM_ID}}">本件藏品</a>
+      <a href="/pricing">上架方案</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="wrap">
+    <p class="eyebrow">{{EYEBROW}}</p>
+    <h1>{{H1}}</h1>
+    <p class="lede">{{LEDE}}</p>
+    <p class="meta">{{DATE}} · 古董圈 Gudong.app · 阅读约 {{READ_MIN}} 分钟 · 本文为公开讨论，不构成鉴定结论</p>
+
+    <p>古董圈 Gudong 是一个面向全球收藏家的古董收藏平台。这篇不是鉴定报告，而是一份公开笔记：把能核验的部分写清楚，把没定的事说成没定。</p>
+
+    <figure>
+      <img src="../{{MAIN_IMAGE}}" alt="{{MAIN_IMAGE_ALT}}" loading="eager">
+      <figcaption>{{MAIN_IMAGE_CAPTION}}</figcaption>
+    </figure>
+
+    <div class="facts">
+      <dl>{{FACTS_ROWS}}</dl>
+    </div>
+
+    {{SECTIONS_HTML}}
+
+    <h2>我们的处理方式</h2>
+    {{STANCE_HTML}}
+
+    <h2>如果这件东西在你手上，按这个顺序看</h2>
+    {{CHECKLIST_HTML}}
+
+    <h2>你怎么看？</h2>
+    {{DISCUSS_HTML}}
+
+    <div class="cta">
+      <p><strong>图片、尺寸与藏家信息</strong>都在藏品页，可以做你自己的判断：</p>
+      <a class="btn" href="/items/{{ITEM_ID}}">查看本件藏品</a>
+      <a class="btn ghost" href="/insights">更多辨伪笔记</a>
+    </div>
+
+    <section class="en-block">
+      <h2>English summary</h2>
+      {{EN_SUMMARY}}
+    </section>
+  </article>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><strong>gudong.app — 高端古董发现平台与藏家网络</strong></p>
+    <p class="disc">本平台仅为古董艺术品信息展示与藏家联络目录，现阶段不参与任何买卖交易、不收取交易佣金，不对藏品真伪及交易纠纷承担法律责任。本文为公开讨论与学习参考，不构成鉴定意见。买卖双方请自行鉴别与线下交割。</p>
+    <p class="disc">© {{YEAR}} gudong.app · <a href="/about">关于</a> · <a href="/insights">收藏知识</a> · <a href="/pricing">上架方案</a></p>
+  </div>
+</footer>
+</body>
+</html>

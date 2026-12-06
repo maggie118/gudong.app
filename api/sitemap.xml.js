@@ -74,6 +74,8 @@ const STATIC = [
   ].map(slug => ({ loc: `/insights/${slug}`, lastmod: LAUNCH })),
   // 2026-12-06 辨伪笔记（配合 Facebook 讨论帖，承接站外流量）
   { loc: '/insights/dongson-bronze-figure-authenticity', lastmod: '2026-12-06' },
+  // gd-note:auto —— 由 scripts/build-item-note.js 自动追加，勿手改此段
+  { loc: '/insights/four-arm-guanyin-bronze-note', lastmod: '2026-12-06' },
 ];
 
 // ---------- Read the SSG snapshot for live item URLs ----------

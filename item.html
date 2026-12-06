@@ -731,6 +731,9 @@ footer { text-align: center; padding: 2.2rem 5% 1.8rem; background: var(--color-
                 <!-- 买家名单 · 关注此藏家（2026-11-07） -->
                 <div id="gdBuyerPanel" style="margin:0 0 1rem;"></div>
 
+                <!-- 双轨内容回链：藏品 ↔ 站内辨伪笔记（由 content/item-notes.json 驱动） -->
+                <div id="gdNoteLink" style="display:none;margin:0 0 1.2rem;padding:1rem 1.1rem;background:#F1E8DF;border-radius:10px;font-size:.9rem;line-height:1.75;"></div>
+
                                 <div class="pwa-action-container" data-gd-wa-btn>
                     <a href="#" target="_blank" rel="noopener noreferrer" class="pwa-wa-username-btn" data-wa-bind="seller">
                         <svg class="wa-svg-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -1802,6 +1805,45 @@ window.gdSharePage = function () {
 })();
 </script>
 <script src="/assets/js/fav-log.js" defer></script>
+<!-- 双轨内容回链：读取 content/item-notes.json，有对应笔记就显示入口 -->
+<script>
+(function () {
+  function currentId() {
+    try {
+      var p = new URLSearchParams(location.search).get('id');
+      if (p) return decodeURIComponent(p);
+      var m = location.pathname.match(/\/items\/([^\/?#]+)/);
+      if (m) return decodeURIComponent(m[1]);
+    } catch (e) {}
+    return '';
+  }
+  function boot() {
+    var id = currentId();
+    var box = document.getElementById('gdNoteLink');
+    if (!id || !box || !window.fetch) return;
+    fetch('/content/item-notes.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (map) {
+        var e = map && map[id];
+        if (!e || !e.slug) return;
+        var a = document.createElement('a');
+        a.href = '/insights/' + encodeURIComponent(e.slug);
+        a.textContent = (e.title_zh || e.slug) + '：怎么看这件东西';
+        a.style.color = '#68432D';
+        a.style.fontWeight = '600';
+        box.innerHTML = '<strong>延伸阅读 · 辨伪笔记</strong><br>';
+        box.appendChild(a);
+        var tail = document.createElement('span');
+        tail.textContent = ' — 三个观察点与藏品页的处理方式。';
+        box.appendChild(tail);
+        box.style.display = '';
+      })
+      .catch(function () {});
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6bcfc6eb5935403fa5b1c5d59cff3b47"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

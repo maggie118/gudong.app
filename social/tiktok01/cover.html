@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#141110;}
+  body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:#F7F1E6;}
+  .bg{position:fixed;left:0;top:0;width:1080px;height:1920px;
+      background:url('file:///C:/Users/Eastw%20Engineering/Documents/Gudong/assets/images/lim-kw/item-lim-15.jpg') center 45%/cover no-repeat;}
+  .veil{position:fixed;left:0;top:0;width:1080px;height:1920px;
+      background:linear-gradient(180deg,rgba(16,13,11,.86) 0%,rgba(16,13,11,.58) 28%,rgba(16,13,11,.55) 55%,rgba(16,13,11,.94) 88%);}
+  .wrap{position:fixed;left:0;top:0;width:1080px;height:1920px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;}
+  .top{position:fixed;top:330px;left:0;width:1080px;text-align:center;font-size:30px;letter-spacing:.36em;color:#D8B879;font-weight:700;}
+  .h{font-size:186px;font-weight:900;line-height:1.12;letter-spacing:.04em;text-shadow:0 10px 40px rgba(0,0,0,.55);}
+  .h .gold{color:#E9C87C;}
+  .sub{margin-top:56px;font-size:52px;font-weight:700;color:#F3EADB;letter-spacing:.06em;line-height:1.6;}
+  .sub small{display:block;margin-top:16px;font-size:34px;color:#C9B79A;font-weight:400;letter-spacing:.12em;}
+  .bar{position:fixed;bottom:400px;left:0;width:1080px;text-align:center;font-size:32px;letter-spacing:.28em;color:#B9A585;}
+</style>
+</head>
+<body>
+  <div class="bg"></div><div class="veil"></div>
+  <div class="top" id="top">GUDONG · 古 董 圈</div>
+  <div class="wrap">
+    <div class="h" id="h1"></div>
+    <div class="sub" id="sub"></div>
+  </div>
+  <div class="bar" id="bar">gudong.app</div>
+<script>
+  var q = location.search;
+  var en = q.indexOf('en') >= 0;
+  if (en) {
+    document.getElementById('top').textContent = 'GUDONG.APP';
+    document.getElementById('h1').innerHTML = 'ZERO<br><span class="gold">COMMISSION</span>';
+    document.getElementById('h1').style.fontSize = '128px';
+    document.getElementById('sub').innerHTML = 'Your own collector gallery<small>S$588 / year · up to 10 items</small>';
+    document.getElementById('bar').textContent = 'DIRECT · NO MIDDLEMAN';
+  } else {
+    document.getElementById('h1').innerHTML = '零抽佣<br><span class="gold">藏家主页</span>';
+    document.getElementById('sub').innerHTML = 'S$588/年 · 最多 10 件<small>买家直接 WhatsApp 找藏家</small>';
+    document.getElementById('bar').textContent = '先 锋 藏 家 · 第 二 批 50 位';
+  }
+</script>
+</body>
+</html>

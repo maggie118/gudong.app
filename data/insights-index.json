@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-06",
   "count": 92,
   "latest": [
     "chinese-export-porcelain-europe",
@@ -1420,11 +1420,11 @@
       },
       "title": {
         "zh": "清代民窑青花怎么分辨年代？3 个上手要点",
-        "en": "Dating Qing folk kiln blue-and-white: 3 hands-on signals"
+        "en": "Dating Qing Dynasty Blue-and-White Porcelain: Glaze, Paste & Cobalt Tone"
       },
       "desc": {
         "zh": "釉面、胎质、发色，三个最容易上手的判断维度。",
-        "en": "Glaze, body, and pigment tone — three of the easiest entry points."
+        "en": "Glaze sheen, paste density and cobalt tone — how Kangxi, Yongzheng and Qianlong read differently."
       },
       "date": "2026-02-18",
       "read": {
@@ -1623,16 +1623,16 @@
     {
       "slug": "coin-casting-dating",
       "kicker": {
-        "zh": "断代方法",
-        "en": "DATING"
+        "zh": "钱币学",
+        "en": "NUMISMATICS"
       },
       "title": {
         "zh": "钱币断代：从“铸法”看年代",
-        "en": "Dating coins by casting method"
+        "en": "Identifying Ancient Chinese Coins: From Mould-Cast to Machine-Struck"
       },
       "desc": {
         "zh": "范铸、翻砂、机制——三种铸法对应三个时代，看懂铸法就能缩小范围。",
-        "en": "Mould, sand, machine — three methods, three eras."
+        "en": "Mould-cast, mother-coin sand casting, machine striking — reading date through method."
       },
       "date": "2026-02-04",
       "read": {
@@ -2143,16 +2143,16 @@
     {
       "slug": "porcelain-marks",
       "kicker": {
-        "zh": "避坑手册",
-        "en": "PITFALLS"
+        "zh": "底款辨识",
+        "en": "BASE MARKS"
       },
       "title": {
         "zh": "瓷器底款怎么看？底款对不上是不是一定假",
-        "en": "Reading porcelain marks — does a wrong mark mean a fake?"
+        "en": "How to Read Chinese Porcelain Reign Marks: Imperial, Folk & Apocryphal"
       },
       "desc": {
         "zh": "官窑、民窑、后朝仿前朝、后加款——底款里的信息比你想的多。",
-        "en": "Imperial, folk, later copies, added marks — there's more in a mark than you think."
+        "en": "Four mark types, six checks on a base, and the misconceptions that cost collectors money."
       },
       "date": "2026-01-24",
       "read": {
@@ -2299,16 +2299,16 @@
     {
       "slug": "jade-buyer-pitfalls",
       "kicker": {
-        "zh": "避坑手册",
-        "en": "PITFALLS"
+        "zh": "玉器指南",
+        "en": "JADE GUIDE"
       },
       "title": {
         "zh": "新手买玉器，最容易踩的 5 个坑",
-        "en": "5 pitfalls new jade buyers fall into"
+        "en": "5 Common Pitfalls When Buying Hetian Jade (and How to Spot Them)"
       },
       "desc": {
         "zh": "从「和田」二字说起，谈谈如何不被话术带走。",
-        "en": "Starting from the word \"Hetian\" — how not to be talked into it."
+        "en": "The word \"Hetian\" is a category, not a guarantee — five traps and their tells."
       },
       "date": "2026-01-16",
       "read": {

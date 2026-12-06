@@ -731,7 +731,7 @@ footer { text-align: center; padding: 2.2rem 5% 1.8rem; background: var(--color-
                 <!-- 买家名单 · 关注此藏家（2026-11-07） -->
                 <div id="gdBuyerPanel" style="margin:0 0 1rem;"></div>
 
-                <!-- 双轨内容回链：藏品 ↔ 站内辨伪笔记（由 content/item-notes.json 驱动） -->
+                <!-- 双轨内容回链：藏品 ↔ 站内辨伪笔记（由 data/item-notes.json 驱动） -->
                 <div id="gdNoteLink" style="display:none;margin:0 0 1.2rem;padding:1rem 1.1rem;background:#F1E8DF;border-radius:10px;font-size:.9rem;line-height:1.75;"></div>
 
                                 <div class="pwa-action-container" data-gd-wa-btn>
@@ -1805,7 +1805,7 @@ window.gdSharePage = function () {
 })();
 </script>
 <script src="/assets/js/fav-log.js" defer></script>
-<!-- 双轨内容回链：读取 content/item-notes.json，有对应笔记就显示入口 -->
+<!-- 双轨内容回链：读取 data/item-notes.json，有对应笔记就显示入口 -->
 <script>
 (function () {
   function currentId() {

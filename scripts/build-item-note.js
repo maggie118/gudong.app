@@ -8,7 +8,7 @@
  *   3. api/sitemap.xml.js 条目      —— 自动进 sitemap
  *   4. items/<id>.html 回链区块     —— 藏品页 → 笔记（幂等，只插一次）
  *   5. social/fb/<slug>.md          —— FB 可直接粘贴的讨论帖文案（含 UTM 链接、A/B/C 互动钩子）
- *   6. content/item-notes.json      —— 注册表，记录某件藏品对应的笔记与 FB 帖
+ *   6. data/item-notes.json      —— 注册表，记录某件藏品对应的笔记与 FB 帖
  *
  * 用法：
  *   node scripts/build-item-note.js --item item-limck-04
@@ -381,7 +381,7 @@ if (!DRY) {
   };
   fs.mkdirSync(path.dirname(REGISTRY), { recursive: true });
   fs.writeFileSync(REGISTRY, JSON.stringify(reg, null, 2) + '\n');
-  actions.push('注册表 -> content/item-notes.json');
+  actions.push('注册表 -> data/item-notes.json');
 }
 
 /* 藏品页回链（幂等；构建时 inject-item-note-links.js 也会再跑一次，防被 --force 覆盖） */

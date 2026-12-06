@@ -5,7 +5,7 @@
  * 为什么单独成一个脚本：build-item-pages.js --force 每次构建都会用模板重生成 items/*.html，
  * 直接手改页面会被覆盖。所以回链必须放在构建链里、在页面生成之后执行。
  *
- * 数据源：content/item-notes.json（由 scripts/build-item-note.js 写入）
+ * 数据源：data/item-notes.json（由 scripts/build-item-note.js 写入）
  * 幂等：同一条藏品重复执行只保留一个回链区块。
  *
  * 用法（不传参数 = 全部）：node scripts/inject-item-note-links.js [item_id]

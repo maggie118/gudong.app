@@ -30,7 +30,7 @@ const TEMPLATE = path.join(ROOT, 'templates', 'note-template.html');
 const INSIGHTS_DIR = path.join(ROOT, 'insights');
 const INSIGHTS_INDEX = path.join(ROOT, 'insights.html');
 const SITEMAP = path.join(ROOT, 'api', 'sitemap.xml.js');
-const REGISTRY = path.join(ROOT, 'content', 'item-notes.json');
+const REGISTRY = path.join(ROOT, 'data', 'item-notes.json');
 const SITE = 'https://www.gudong.app';
 
 const argv = process.argv.slice(2);

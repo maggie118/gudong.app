@@ -15,9 +15,9 @@ node scripts/build-item-note.js --item item-limck-01 --slug four-arm-guanyin-bro
 | `insights.html` | 自动插入「收藏知识」列表条目，前端渲染首页卡片 |
 | `api/sitemap.xml.js` | 在 `// gd-note:auto` 段落自动追加 URL + lastmod |
 | `items/<id>.html` | 藏品页插入「延伸阅读 · 辨伪笔记」回链（幂等） |
-| `item.html` | 前端读 `content/item-notes.json` 渲染回链，覆盖 `/items/:id` 重写路由的情况 |
+| `item.html` | 前端读 `data/item-notes.json` 渲染回链，覆盖 `/items/:id` 重写路由的情况 |
 | `social/fb/<slug>.md` | FB 讨论帖文案：钩子 + 三个观察点 + A/B/C 选项 + 带 UTM 的站内链接 + 英文版 + 发布后动作 |
-| `content/item-notes.json` | 注册表：藏品 ID ↔ 笔记 ↔ FB 帖 permalink |
+| `data/item-notes.json` | 注册表：藏品 ID ↔ 笔记 ↔ FB 帖 permalink |
 
 事实（尺寸、重量、价格、藏家、图片、年代字段）全部来自 `data/listings.json`，不手抄。观察点由品类模板给出：
 

@@ -14,7 +14,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
-const REGISTRY = path.join(ROOT, 'content', 'item-notes.json');
+const REGISTRY = path.join(ROOT, 'data', 'item-notes.json');
 const ITEMS_DIR = path.join(ROOT, 'items');
 
 const S = '<!-- gd-note-link:start -->';

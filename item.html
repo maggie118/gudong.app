@@ -1821,7 +1821,7 @@ window.gdSharePage = function () {
     var id = currentId();
     var box = document.getElementById('gdNoteLink');
     if (!id || !box || !window.fetch) return;
-    fetch('/content/item-notes.json', { cache: 'no-cache' })
+    fetch('/data/item-notes.json', { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (map) {
         var e = map && map[id];

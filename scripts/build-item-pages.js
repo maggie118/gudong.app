@@ -401,6 +401,14 @@ function main() {
     // 片段缺失属于模板与数据漂移，明确失败以便发现
     process.exitCode = 1;
   }
+// 双轨内容回链：页面刚被重生成，这里补回「延伸阅读 · 辨伪笔记」区块
+  // 放在本脚本内而不是只挂 npm run build，是因为 Vercel 可能用自定义 build 命令，只跑本脚本。
+  try {
+    const injected = require('./inject-item-note-links')();
+    if (injected.updated) console.log(`  注入藏品笔记回链 ${injected.updated} 条`);
+  } catch (e) {
+    console.warn(`  inject-item-note-links 跳过：${e.message}`);
+  }
 }
 
 main();

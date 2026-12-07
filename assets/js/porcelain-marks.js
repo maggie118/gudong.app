@@ -35,7 +35,7 @@
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const bi = o => `<span class="zh">${esc(o.zh)}</span><span class="en">${esc(o.en)}</span>`;
   const S = {q: '', era: 'all', reign: '', type: 'all', sc: 'all'};
-  let D = null, LANG = 'both';
+  let D = null, LANG = 'zh';
 
   /* ---------- 语言切换 ---------- */
   const PH = {zh: '搜索款识 / 朝代，如：成化、乾隆、慎德堂', en: 'Search marks, e.g. Chenghua, Qianlong, Shen De Tang', both: '搜索 Search：成化 · 乾隆 · 慎德堂 · peranakan'};
@@ -49,7 +49,7 @@
   }
   let saved = null; try { saved = localStorage.getItem('gudong_pm_lang'); } catch (e) {}
   window.cycleLang = () => setLang({zh: 'en', en: 'both', both: 'zh'}[LANG]);
-  setLang(saved);
+  setLang(saved || 'zh');
   document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
 
 

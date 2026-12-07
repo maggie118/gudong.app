@@ -534,3 +534,12 @@ main section{margin-bottom:3.2rem;padding:0}
 .rel-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1.2rem;font-size:.8rem;color:var(--color-text-secondary)}
 .rel-foot p{max-width:620px}.rel-foot a{font-weight:600;text-decoration:none;white-space:nowrap}.rel-foot a:hover{text-decoration:underline}
 @media(max-width:560px){.rel-grid{grid-template-columns:repeat(2,1fr);gap:.8rem}.rel-foot{flex-direction:column;align-items:flex-start}}
+
+/* ===== 接入修正：双语模式下的排版与首访语言 ===== */
+html[data-lang=both] .bi > .en{display:block!important;margin-top:.22em}
+html[data-lang=both] .bi > .zh:only-child{margin-top:0}
+html[data-lang=both] .chip .en,
+html[data-lang=both] .frow .en{display:block!important;font-size:.72em;line-height:1.25;margin-top:.06em}
+html[data-lang=both] .notice .en{display:block!important;margin-top:.3em}
+html[data-lang=both] .footer-nav .en,
+html[data-lang=both] footer .en{display:inline!important}

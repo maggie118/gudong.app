@@ -452,10 +452,11 @@ html[data-lang=both] .chip .en{font-size:.72em}
 .hero p{max-width:720px;margin:1rem auto 0;color:var(--color-text-secondary)}
 .sec-h{margin-bottom:1.3rem}.sec-h h2{font-size:1.45rem}
 /* 筛选 */
-.filters{top:80px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--card-radius);padding:1.2rem;box-shadow:var(--shadow-sm);position:sticky;z-index:20}
+.filters{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--card-radius);padding:1.2rem;box-shadow:var(--shadow-sm);position:relative;z-index:2}
 #q{width:100%;min-height:46px;padding:.7rem 1rem;border:1px solid var(--color-border);border-radius:8px;font:1rem var(--font-sans);background:var(--color-bg)}
 #q:focus{outline:0;border-color:var(--color-gold);box-shadow:var(--ring)}
 .frow{display:flex;gap:.5rem;align-items:flex-start;margin-top:.8rem;flex-wrap:wrap}
+.frow[hidden]{display:none}
 .flabel{flex:0 0 5.5rem;font-size:.78rem;font-weight:600;color:var(--color-text-secondary);padding-top:.5rem}
 .chips{display:flex;gap:.4rem;flex-wrap:wrap;flex:1}
 .chip{border:1px solid var(--color-border);background:var(--color-surface);border-radius:999px;padding:.35rem .85rem;min-height:38px;font:500 .83rem/1.25 var(--font-sans);color:var(--color-text);cursor:pointer;text-align:center}

@@ -340,6 +340,7 @@
             margin: 0 auto;
             padding: 3.4rem 5% 4.5rem;
             min-height: 80vh;
+        }
         footer {
             text-align: center;
             padding: 2.6rem 5% 2rem;
@@ -535,7 +536,7 @@ main section{margin-bottom:3.2rem;padding:0}
 .rel-tags{font-size:.78rem;color:var(--color-primary)}
 .rel-by{font-size:.76rem;color:var(--color-text-muted)}
 .rel-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1.2rem;font-size:.8rem;color:var(--color-text-secondary)}
-.rel-foot p{max-width:620px}.rel-foot a{font-weight:600;text-decoration:none;white-space:nowrap}.rel-foot a:hover{text-decoration:underline}
+.rel-foot p{max-width:620px}.rel-foot a{font-weight:600;text-decoration:none;white-space:nowrap;color:var(--color-primary)}.rel-foot a:hover{text-decoration:underline}
 @media(max-width:560px){.rel-grid{grid-template-columns:repeat(2,1fr);gap:.8rem}.rel-foot{flex-direction:column;align-items:flex-start}}
 
 /* ===== 接入修正：双语模式下的排版与首访语言 ===== */

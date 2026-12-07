@@ -116,16 +116,6 @@
         "id": "auspicious",
         "zh": "吉言赞颂款",
         "en": "Auspicious Mark"
-      },
-      {
-        "id": "symbol",
-        "zh": "花押图形款",
-        "en": "Symbol Mark"
-      },
-      {
-        "id": "export",
-        "zh": "东南亚与外销瓷款",
-        "en": "SE Asia & Export"
       }
     ],
     "script": [
@@ -148,11 +138,6 @@
         "id": "red-stamp",
         "zh": "矾红印章",
         "en": "Iron-red / Seal-style"
-      },
-      {
-        "id": "molded",
-        "zh": "模印暗刻",
-        "en": "Molded / Incised"
       }
     ]
   },

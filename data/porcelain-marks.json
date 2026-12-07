@@ -197,7 +197,7 @@
         "zh": "最易混淆的款之一：康熙、雍正乃至民国均有大量「大明成化年製」寄托款，不可仅凭款文断代。",
         "en": "Among the most copied marks: Kangxi, Yongzheng and Republic-period wares carry many apocryphal Chenghua marks. Never date by the mark alone."
       },
-      "img": "/assets/images/marks/chenghua-6char.svg",
+      "img": "/assets/images/marks/chenghua-6char.jpg",
       "link": "/collection?era=ming-chenghua",
       "kw": [
         "成化",
@@ -205,7 +205,8 @@
         "chenghua",
         "doucai",
         "斗彩"
-      ]
+      ],
+      "photo": true
     },
     {
       "id": "xuande-6char",
@@ -668,6 +669,58 @@
         "大清光绪年制",
         "guangxu",
         "楷书",
+        "reign mark"
+      ]
+    },
+    {
+      "id": "guangxu-6char-red",
+      "cols": [
+        "大清光",
+        "緒年製"
+      ],
+      "frame": "none",
+      "ink": "red",
+      "name": {
+        "zh": "大清光緒年製（矾红）",
+        "en": "Da Qing Guangxu Nianzhi (Iron-red)"
+      },
+      "eras": [
+        "qing-guangxu"
+      ],
+      "types": [
+        "reign"
+      ],
+      "sc": [
+        "kai",
+        "red-stamp"
+      ],
+      "layout": {
+        "zh": "六字楷书 · 双行，矾红书于外底，无圈框",
+        "en": "Six characters, regular script, two columns, iron-red on the base, unframed"
+      },
+      "obs": {
+        "zh": [
+          "矾红呈橘红至砖红色，色泽浮于釉面，浓处略见刷痕",
+          "笔画率意、结体略松，多见于晚清民窑及彩绘器底"
+        ],
+        "en": [
+          "Iron-red ranges from orange to brick red, sitting on the glaze with visible brush drag where thick",
+          "Loose, quick strokes, often seen on late Qing commercial and enamelled wares"
+        ]
+      },
+      "warn": {
+        "zh": "矾红款识别难度高于青花，颜色鲜艳不等于年代早；民国及当代仿品大量使用化学红彩，须看彩料沉浮与胎釉，不能凭款断代。",
+        "en": "Iron-red marks are harder to judge than blue ones, and bright colour is no proof of age. Republic and modern copies often use chemical reds — examine the pigment and body, never the mark alone."
+      },
+      "img": "/assets/images/marks/guangxu-6char-red.jpg",
+      "photo": true,
+      "link": "/collection?era=qing-guangxu",
+      "kw": [
+        "光绪",
+        "光緒",
+        "矾红款",
+        "guangxu",
+        "iron-red",
         "reign mark"
       ]
     },

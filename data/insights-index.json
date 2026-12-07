@@ -1,13 +1,91 @@
 {
-  "updated": "2026-12-06",
-  "count": 92,
+  "updated": "2026-12-07",
+  "count": 95,
   "latest": [
-    "chinese-export-porcelain-europe",
-    "chu-dau-vs-jingdezhen",
-    "hongmu-table-value-singapore",
-    "peranakan-silver-collecting"
+    "bencharong-authenticity-thailand",
+    "nyonya-silver-value-singapore",
+    "sell-inherited-chinese-porcelain-uk",
+    "chinese-export-porcelain-europe"
   ],
   "articles": [
+    {
+      "slug": "bencharong-authenticity-thailand",
+      "kicker": {
+        "zh": "鉴定辨伪 · 泰式五彩",
+        "en": "AUTHENTICATION · BENCHARONG"
+      },
+      "title": {
+        "zh": "泰国 Bencharong 五彩瓷怎么看真假？老件与近代仿品的 5 个区别",
+        "en": "Bencharong: how to tell old Thai five-colour porcelain from modern copies"
+      },
+      "desc": {
+        "zh": "景德镇烧胎、泰国加彩描金——看胎釉、金水、笔意、圈足与配色五处，筛掉大部分旅游品。",
+        "en": "Chinese bodies, Thai enamels: five checks that filter out most tourist wares and copies."
+      },
+      "date": "2026-12-07",
+      "read": {
+        "zh": "7 分钟",
+        "en": "7 min"
+      },
+      "mark": "彩",
+      "tone": "guide",
+      "series": {
+        "zh": "瓷器系列",
+        "en": "Porcelain"
+      }
+    },
+    {
+      "slug": "nyonya-silver-value-singapore",
+      "kicker": {
+        "zh": "行情观察 · 估值",
+        "en": "MARKET · VALUATION"
+      },
+      "title": {
+        "zh": "新加坡娘惹银器值多少钱？2026 行情与变现渠道",
+        "en": "Straits Chinese silver: what it is worth in Singapore in 2026"
+      },
+      "desc": {
+        "zh": "单件 S$80–350、成套 S$800–3,000——成色、款记、工艺与完整度怎么影响价格。",
+        "en": "S$80–350 a piece, S$800–3,000 a service — how purity, marks, technique and completeness move the price."
+      },
+      "date": "2026-12-07",
+      "read": {
+        "zh": "8 分钟",
+        "en": "8 min"
+      },
+      "mark": "银",
+      "tone": "market",
+      "series": {
+        "zh": "新加坡本地",
+        "en": "Local Singapore"
+      }
+    },
+    {
+      "slug": "sell-inherited-chinese-porcelain-uk",
+      "kicker": {
+        "zh": "行情观察 · 出手",
+        "en": "MARKET · SELLING"
+      },
+      "title": {
+        "zh": "英国继承来的中国瓷器去哪里卖？拍卖、古董商与线上渠道的真实成本",
+        "en": "Where to sell inherited Chinese porcelain in the UK: auction, dealer or online"
+      },
+      "desc": {
+        "zh": "卖家佣金 15%–25%、保险 1%–1.5%、流拍与压价的真实数字，以及三类要避开的人。",
+        "en": "Commission, insurance, unsold risk and dealer discounts — the real numbers, plus three people to avoid."
+      },
+      "date": "2026-12-07",
+      "read": {
+        "zh": "8 分钟",
+        "en": "8 min"
+      },
+      "mark": "卖",
+      "tone": "market",
+      "series": {
+        "zh": "传世与策略",
+        "en": "Strategy"
+      }
+    },
     {
       "slug": "chinese-export-porcelain-europe",
       "kicker": {

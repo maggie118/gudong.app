@@ -72,6 +72,8 @@ const STATIC = [
     'yixing-teapot-singapore','peranakan-silver-collecting','porcelain-shards-value',
     // 2026-11-30 第五批长尾文章（新加坡/东南亚/欧美）
     'hongmu-table-value-singapore','chu-dau-vs-jingdezhen','chinese-export-porcelain-europe',
+    // 2026-12-07 第六批长尾文章（新加坡/东南亚·泰国/欧美·英国）
+    'nyonya-silver-value-singapore','bencharong-authenticity-thailand','sell-inherited-chinese-porcelain-uk',
   ].map(slug => ({ loc: `/insights/${slug}`, lastmod: LAUNCH })),
   // 2026-12-06 辨伪笔记（配合 Facebook 讨论帖，承接站外流量）
   // gd-note:auto —— 由 scripts/build-item-note.js 自动追加，勿手改此段

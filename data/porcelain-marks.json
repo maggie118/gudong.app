@@ -331,17 +331,17 @@
         "blue-hand"
       ],
       "layout": {
-        "zh": "双行六字楷书 · 青花双圈",
-        "en": "Six characters, two columns, regular script, double ring"
+        "zh": "六字楷书 · 三列两行，青花单圈",
+        "en": "Six characters, regular script, three columns of two, single blue ring"
       },
       "obs": {
         "zh": [
           "翠毛蓝发色青翠明快，浓淡层次分明",
-          "釉面莹亮，字体工整端正；康熙中晚期常以双圈或花押代款"
+          "釉面莹亮，字体工整端正；康熙中晚期常以单圈、双圈或花押代款"
         ],
         "en": [
           "'Kingfisher' blue: bright, clear tonal gradations",
-          "Glossy glaze, neat characters; mid-to-late Kangxi often uses a ring or symbol instead of a reign mark"
+          "Glossy glaze, neat characters; mid-to-late Kangxi often uses a single or double ring, or a symbol, instead of a reign mark"
         ]
       },
       "warn": {
@@ -382,8 +382,8 @@
         "red-stamp"
       ],
       "layout": {
-        "zh": "双行六字楷书 · 青花或矾红，常见双圈",
-        "en": "Six characters, two columns, regular script; blue or iron-red, often in a double ring"
+        "zh": "六字楷书 · 双行，青花或矾红，常见单圈或双圈",
+        "en": "Six characters, two columns, regular script; blue or iron-red, usually in a single or double ring"
       },
       "obs": {
         "zh": [

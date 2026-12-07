@@ -300,14 +300,15 @@
         "zh": "万历款与嘉靖款字形相近，清代亦有仿嘉靖款；须结合青料发色与胎釉判断。",
         "en": "Wanli and Jiajing marks look alike and Qing copies exist; judge by cobalt tone, body and glaze."
       },
-      "img": "/assets/images/marks/jiajing-6char.svg",
+      "img": "/assets/images/marks/jiajing-6char.jpg",
       "link": "/collection?era=ming-jiajing",
       "kw": [
         "嘉靖",
         "大明嘉靖年制",
         "jiajing",
         "回青"
-      ]
+      ],
+      "photo": true
     },
     {
       "id": "kangxi-6char",

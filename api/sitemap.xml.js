@@ -27,6 +27,7 @@ const STATIC = [
   { loc: '/tools/',                 lastmod: LAUNCH },
   // Collector utility tools
   { loc: '/tools/era-lookup',        lastmod: LAUNCH },
+  { loc: '/tools/porcelain-marks', lastmod: '2026-12-07' },
   { loc: '/tools/ganzhi',            lastmod: LAUNCH },
   { loc: '/tools/year-since',        lastmod: LAUNCH },
   { loc: '/tools/checklist',         lastmod: LAUNCH },

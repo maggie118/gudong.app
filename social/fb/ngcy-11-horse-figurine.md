@@ -38,5 +38,6 @@ Full 3-angle photos (front, back & base), detailed specs, and direct collector W
 ## 发布状态
 
 - [x] 已发布（2026-12-07，古董圈 gudong.app 企业公共主页，公开）
-- [x] permalink：https://www.facebook.com/61596939186149/posts/122107235673564639/（短链）`n  - 规范链接：https://www.facebook.com/permalink.php?story_fbid=pfbid0WubQphmMZ9MKBsqarZVdB6g4XTgCP76dsuAdz3KEvRNSFGi77tykbnUE3e35cM8ul&id=61596939186149
+- [x] permalink：https://www.facebook.com/61596939186149/posts/122107235673564639/（短链）
+  - 规范链接：https://www.facebook.com/permalink.php?story_fbid=pfbid0WubQphmMZ9MKBsqarZVdB6g4XTgCP76dsuAdz3KEvRNSFGi77tykbnUE3e35cM8ul&id=61596939186149
 - [x] 第一条评论已贴（Page 身份，含 item-ngcy-11 链接，Facebook 自动生成站点卡片预览）

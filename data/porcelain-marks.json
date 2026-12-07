@@ -765,7 +765,7 @@
         "zh": "后世仿款极多，须结合胎釉、彩料与器型，勿凭款文定论。",
         "en": "Very widely copied later; weigh body, glaze, enamels and form rather than the mark."
       },
-      "img": "/assets/images/marks/shendetang.svg",
+      "img": "/assets/images/marks/shendetang.jpg",
       "link": "/collection?era=qing-daoguang",
       "kw": [
         "慎德堂",
@@ -773,7 +773,8 @@
         "daoguang",
         "hall mark",
         "堂名款"
-      ]
+      ],
+      "photo": true
     },
     {
       "id": "dayazhai",

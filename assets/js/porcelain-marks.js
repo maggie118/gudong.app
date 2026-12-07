@@ -130,7 +130,8 @@
   function card(m) {
     const tags = m.eras.slice(0, 2).map(e => eraMap[e] && `<span class="tag">${bi(eraMap[e])}</span>`).join('') +
       m.types.map(t => typeOf(t) && `<span class="tag t">${bi(typeOf(t))}</span>`).join('') +
-      (m.indicative ? `<span class="tag ind">${bi({zh: '格式示意', en: 'Template'})}</span>` : '');
+      (m.indicative ? `<span class="tag ind">${bi({zh: '格式示意', en: 'Template'})}</span>` : '') +
+      (m.photo ? `<span class="tag ph">${bi({zh: '实拍底款', en: 'Photographed'})}</span>` : '');
     return `<article class="card" id="m-${esc(m.id)}">
       <button type="button" class="spec" data-id="${esc(m.id)}" aria-label="放大 Enlarge">${specimen(m)}<img src="${esc(m.img)}" alt="${esc(m.name.zh)} ${esc(m.name.en)}" loading="lazy"><span class="zoom">⤢</span></button>
       <div class="cbody"><h3 class="bi"><span class="zh">${esc(m.name.zh)}</span><span class="en">${esc(m.name.en)}</span></h3>

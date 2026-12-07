@@ -505,7 +505,7 @@
         "zh": "嘉庆、道光篆书款与乾隆款结构相近；晚清民国仿款线条僵硬，须细比字口与釉彩。",
         "en": "Jiaqing and Daoguang seal marks resemble Qianlong's; later copies have stiff lines. Compare stroke ends and glaze/enamel."
       },
-      "img": "/assets/images/marks/qianlong-seal.svg",
+      "img": "/assets/images/marks/qianlong-seal.jpg",
       "link": "/collection?era=qing-qianlong",
       "kw": [
         "乾隆",
@@ -513,7 +513,8 @@
         "qianlong",
         "篆书",
         "seal script"
-      ]
+      ],
+      "photo": true
     },
     {
       "id": "jiaqing-seal",

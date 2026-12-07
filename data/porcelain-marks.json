@@ -568,6 +568,110 @@
       ]
     },
     {
+      "id": "daoguang-seal",
+      "cols": [
+        "大清",
+        "道光",
+        "年製"
+      ],
+      "frame": "double-square",
+      "ink": "blue",
+      "name": {
+        "zh": "大清道光年製（篆书）",
+        "en": "Da Qing Daoguang Nianzhi (Seal Script)"
+      },
+      "eras": [
+        "qing-daoguang"
+      ],
+      "types": [
+        "reign"
+      ],
+      "sc": [
+        "seal",
+        "blue-hand"
+      ],
+      "layout": {
+        "zh": "六字三行篆书 · 细方框，青花书于足内",
+        "en": "Six characters, three columns, seal script in a fine square frame, underglaze blue inside the foot"
+      },
+      "obs": {
+        "zh": [
+          "篆法方整紧凑，笔画匀停，转折略显圆钝",
+          "字外加细线方框，框线常不闭合或粗细不匀；釉面白中泛青，足端滚圆"
+        ],
+        "en": [
+          "Compact, square seal forms with even strokes and slightly blunt turns",
+          "A fine square frame often uneven or not fully closed; glaze white with a green cast and rounded foot rim"
+        ]
+      },
+      "warn": {
+        "zh": "道光篆书款与嘉庆、咸丰款结构接近，晚清民国及当代仿款尤多；须结合青料发色、釉面橘皮与画工判断，不能凭款断代。",
+        "en": "Daoguang seal marks resemble Jiaqing and Xianfeng ones, and late Qing, Republic and modern copies abound. Judge by cobalt tone, orange-peel glaze and painting — never by the mark alone."
+      },
+      "img": "/assets/images/marks/daoguang-seal.jpg",
+      "photo": true,
+      "link": "/collection?era=qing-daoguang",
+      "kw": [
+        "道光",
+        "大清道光年制",
+        "daoguang",
+        "篆书",
+        "seal mark"
+      ]
+    },
+    {
+      "id": "guangxu-6char",
+      "cols": [
+        "大清光",
+        "緒年製"
+      ],
+      "frame": "none",
+      "ink": "blue",
+      "name": {
+        "zh": "大清光緒年製",
+        "en": "Da Qing Guangxu Nianzhi"
+      },
+      "eras": [
+        "qing-guangxu"
+      ],
+      "types": [
+        "reign"
+      ],
+      "sc": [
+        "kai",
+        "blue-hand"
+      ],
+      "layout": {
+        "zh": "六字楷书 · 双行，青花书于外底，多无圈框",
+        "en": "Six characters, regular script, two columns, underglaze blue on the base, usually unframed"
+      },
+      "obs": {
+        "zh": [
+          "字口清楚但笔画偏细弱，结体略显疏散",
+          "青花发色偏灰蓝或带紫，釉面较薄而光亮；晚期民窑大量书写此类款"
+        ],
+        "en": [
+          "Clear but thin, slightly loose characters",
+          "Cobalt leans grey-blue or purplish; thinner, glossier glaze. Widely used on late-period kiln wares"
+        ]
+      },
+      "warn": {
+        "zh": "光绪款存世量大、仿品亦多，官窑与民窑写法差别明显；须结合胎质、彩料与画工判断，不能凭款断代。",
+        "en": "Guangxu marks are abundant and much copied; imperial and commercial writing differ clearly. Judge by body, enamels and painting — never by the mark alone."
+      },
+      "img": "/assets/images/marks/guangxu-6char.jpg",
+      "photo": true,
+      "link": "/collection?era=qing-guangxu",
+      "kw": [
+        "光绪",
+        "光緒",
+        "大清光绪年制",
+        "guangxu",
+        "楷书",
+        "reign mark"
+      ]
+    },
+    {
       "id": "shendetang",
       "cols": [
         "慎德",

@@ -526,17 +526,19 @@ main section{margin-bottom:3.2rem;padding:0}
 
 /* ===== 站内相关瓷器藏品 ===== */
 .rel-note{margin-top:.4rem;font-size:.84rem;color:var(--color-text-secondary)}
-.rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.1rem}
+.rel-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.9rem}
 .rel-card{display:flex;flex-direction:column;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--card-radius);overflow:hidden;text-decoration:none;color:inherit;box-shadow:var(--shadow-xs);transition:box-shadow var(--dur) var(--ease),transform var(--dur) var(--ease)}
 .rel-card:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}
 .rel-img{aspect-ratio:4/3;background:var(--color-bg-alt)}
 .rel-img img{width:100%;height:100%;object-fit:cover;display:block}
-.rel-body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.35rem}
-.rel-body h3{font-size:.98rem}
-.rel-tags{font-size:.78rem;color:var(--color-primary)}
-.rel-by{font-size:.76rem;color:var(--color-text-muted)}
+.rel-body{padding:.7rem .75rem .85rem;display:flex;flex-direction:column;gap:.25rem}
+.rel-body h3{font-size:.86rem;line-height:1.35}
+.rel-tags{font-size:.72rem;color:var(--color-primary)}
+.rel-by{font-size:.71rem;color:var(--color-text-muted)}
 .rel-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1.2rem;font-size:.8rem;color:var(--color-text-secondary)}
 .rel-foot p{max-width:620px}.rel-foot a{font-weight:600;text-decoration:none;white-space:nowrap;color:var(--color-primary)}.rel-foot a:hover{text-decoration:underline}
+@media(max-width:1100px){.rel-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:820px){.rel-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.rel-grid{grid-template-columns:repeat(2,1fr);gap:.8rem}.rel-foot{flex-direction:column;align-items:flex-start}}
 
 /* ===== 接入修正：双语模式下的排版与首访语言 ===== */

@@ -247,7 +247,7 @@
         "zh": "康熙、雍正、乾隆及晚清民国均有仿宣德款；仿品的铁锈斑常显得刻意、浮于表面。",
         "en": "Kangxi, Yongzheng, Qianlong, late Qing and Republic wares all copy Xuande marks; imitation iron spots often look contrived."
       },
-      "img": "/assets/images/marks/xuande-6char.svg",
+      "img": "/assets/images/marks/xuande-6char.jpg",
       "link": "/collection?era=ming-xuande",
       "kw": [
         "宣德",
@@ -255,7 +255,8 @@
         "xuande",
         "sumaliqing",
         "苏麻离青"
-      ]
+      ],
+      "photo": true
     },
     {
       "id": "jiajing-6char",

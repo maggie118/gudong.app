@@ -1080,7 +1080,19 @@ body[data-lang="en"] .pm-addon-desc.en, body[data-lang="en"] .pm-addon-title em 
     <section id="social-addon" style="margin-top:2.2rem;">
       <style>
         #social-addon{background:#fffdf6;border:1px solid var(--color-border);border-radius:var(--card-radius);padding:1.6rem 1.5rem 1.4rem}
-        #social-addon .sa-head{margin-bottom:1.2rem}
+        #social-addon .sa-head{margin-bottom:0}
+        #social-addon details.sa-fold{margin:0;border-top:0;padding-top:0}
+        #social-addon summary.sa-head{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+        #social-addon summary.sa-head::-webkit-details-marker{display:none}
+        #social-addon summary.sa-head::marker{content:""}
+        #social-addon .sa-fold[open] summary.sa-head{margin-bottom:1.2rem}
+        #social-addon .sa-toggle{display:inline-flex;align-items:center;gap:.4rem;flex-shrink:0;border:1px solid var(--color-border);border-radius:999px;padding:.4rem .85rem;font-size:.78rem;color:var(--color-primary-dark);background:#fff;white-space:nowrap;margin-top:.2rem}
+        #social-addon .sa-toggle .sa-close-txt{display:none}
+        #social-addon .sa-fold[open] .sa-toggle .sa-open-txt{display:none}
+        #social-addon .sa-fold[open] .sa-toggle .sa-close-txt{display:inline}
+        #social-addon .sa-chev{transition:transform .25s ease;font-size:.7rem;line-height:1}
+        #social-addon .sa-fold[open] .sa-chev{transform:rotate(180deg)}
+        #social-addon summary.sa-head:hover .sa-toggle{border-color:var(--color-primary);color:var(--color-primary)}
         #social-addon .sa-kicker{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--color-bronze-muted);margin-bottom:.45rem}
         #social-addon h3{font-family:var(--font-serif);font-size:1.24rem;color:var(--color-primary-dark);margin:0 0 .5rem;line-height:1.4}
         #social-addon .sa-sub{font-size:.9rem;color:var(--color-text-secondary);line-height:1.7;max-width:760px;margin:0}
@@ -1110,33 +1122,37 @@ body[data-lang="en"] .pm-addon-desc.en, body[data-lang="en"] .pm-addon-title em 
         #social-addon .sa-more-note{font-size:.78rem;color:var(--color-text-muted);margin:1rem 0 0;line-height:1.65}
         @media(max-width:640px){#social-addon .sa-groups{grid-template-columns:1fr}}
       </style>
-      <div class="sa-head">
-        <div class="sa-kicker">Optional Social Media Add-on</div>
-        <h3><span class="zh">增值宣传套餐 · 藏品社媒双语短视频</span><span class="en">Optional Social Media Showcase Packages</span></h3>
-        <p class="sa-sub"><span class="zh">没有时间拍视频、也不熟悉社媒运营？只要提供清晰的器物照片与基础资料，我们为您制作中英双语质感短片——适合「用完免费额度后想继续做视频」或「只想单独做视频推广」的藏家。</span><span class="en">No time to shoot video or run social accounts? Send clear photos of the piece plus basic details, and we produce a bilingual short film with a refined finish — for collectors who have used their complimentary video and want more, or who simply want video promotion on its own.</span></p>
-      </div>
+      <details class="sa-fold">
+      <summary class="sa-head">
+        <div>
+          <div class="sa-kicker"><span class="zh">增值宣传套餐</span><span class="en">Optional Social Media Add-on</span></div>
+          <h3><span class="zh">藏品社媒双语短视频套餐</span><span class="en">Optional Social Media Showcase Packages</span></h3>
+          <p class="sa-sub"><span class="zh">没有时间拍视频、也不熟悉社媒运营？只要提供清晰的器物照片与基础资料，我们为您制作中英双语质感短片——适合「用完免费额度后想继续做视频」或「只想单独做视频推广」的藏家。</span><span class="en">No time to shoot video or run social accounts? Send clear photos of the piece plus basic details, and we produce a bilingual short film with a refined finish — for collectors who have used their complimentary video and want more, or who simply want video promotion on its own.</span></p>
+        </div>
+        <span class="sa-toggle"><span class="sa-open-txt zh">展开套餐</span><span class="sa-open-txt en">View packages</span><span class="sa-close-txt zh">收起</span><span class="sa-close-txt en">Close</span><span class="sa-chev">▾</span></span>
+      </summary>
       <div class="sa-grid">
         <div class="sa-card">
-          <div class="sa-name"><span class="zh">单条加购 · Single Reel</span><span class="en">Single Reel</span></div>
+          <div class="sa-name"><span class="zh">单条加购</span><span class="en">Single Reel</span></div>
           <div class="sa-price">S$68<small><span class="zh">/ 条</span><span class="en">/ reel</span></small></div>
           <p class="sa-body"><span class="zh">1 条 15–30 秒双语图文短视频制作 + 文案标签</span><span class="en">One 15–30s bilingual photo-to-video reel, with copy and hashtags</span></p>
           <p class="sa-fit"><span class="zh">适合：想为某件重点重器单独做社媒预热的藏家</span><span class="en">Best for: warming up a single highlight piece on social media</span></p>
         </div>
         <div class="sa-card mid">
-          <div class="sa-name"><span class="zh">轻量月包 · Starter（4 条）</span><span class="en">Starter Monthly（4 reels）</span></div>
+          <div class="sa-name"><span class="zh">轻量月包（4 条）</span><span class="en">Starter Monthly (4 reels)</span></div>
           <div class="sa-price">S$280<small><span class="zh">/ 月</span><span class="en">/ month</span></small></div>
           <p class="sa-body"><span class="zh">每月 4 条双语短视频（每周 1 更）+ 双语文案与标签</span><span class="en">4 bilingual reels a month (one update a week), with bilingual copy and hashtags</span></p>
           <p class="sa-fit"><span class="zh">适合：希望保持线上持续曝光的私人藏家与精品小店</span><span class="en">Best for: private collectors and small galleries keeping steady exposure</span></p>
         </div>
         <div class="sa-card">
-          <div class="sa-name"><span class="zh">标准月包 · Growth（8 条）</span><span class="en">Growth Monthly（8 reels）</span></div>
+          <div class="sa-name"><span class="zh">标准月包（8 条）</span><span class="en">Growth Monthly (8 reels)</span></div>
           <div class="sa-price">S$480<small><span class="zh">/ 月</span><span class="en">/ month</span></small></div>
           <p class="sa-body"><span class="zh">每月 8 条双语短视频（每周 2 更）+ 双语文案与标签 + 同步代发</span><span class="en">8 bilingual reels a month (two updates a week), bilingual copy and hashtags, plus posting on your behalf</span></p>
           <p class="sa-fit"><span class="zh">适合：藏品丰富、希望系统化拓展海外客源的藏家</span><span class="en">Best for: established collections building overseas reach systematically</span></p>
         </div>
       </div>
       <div class="sa-more">
-        <h4><span class="zh">其他增值服务（Other Add-ons）</span><span class="en">Other Add-ons</span></h4>
+        <h4><span class="zh">其他增值服务</span><span class="en">Other Add-ons</span></h4>
         <p class="sa-more-sub"><span class="zh">按件计费或按区间报价，可与上架、藏馆年费一并选购；也可单买。</span><span class="en">Priced per item or quoted by range — add them to a listing or a gallery plan, or buy on their own.</span></p>
         <div class="sa-groups">
           <div class="sa-group">
@@ -1175,6 +1191,7 @@ body[data-lang="en"] .pm-addon-desc.en, body[data-lang="en"] .pm-addon-title em 
         <summary><span class="zh">交付流程与说明（点开）</span><span class="en">How it works (open)</span></summary>
         <p><span class="zh">① 您提供 3–8 张清晰照片或零散手机片段、器物名称与一句话卖点；② 我们先出 15–30 秒竖屏剪辑（配乐、基础节奏卡点、中英字幕），1 次修改；③ 确认后发布到「古董圈 gudong.app」企业主页，成片与文案一并交付给您，可自行转发到其他平台；④ 不含付费广告投放，不代写鉴定结论，视频不改变器物真实颜色与品相。月包按自然月计，未用完的条数不结转。</span><span class="en">① You send 3–8 clear photos or rough phone clips, the item name and one selling line. ② We deliver a 15–30s vertical edit (music, basic beat cuts, bilingual subtitles) with one round of revisions. ③ Once approved, it is published on the “Gudong” business page and the file plus copy are handed to you for reuse elsewhere. ④ Paid advertising is not included; we do not write authentication conclusions, and the video never alters the item’s true colour or condition. Monthly packages run per calendar month; unused reels do not roll over.</span></p>
       </details>
+    </details>
     </section>
   </section>
 

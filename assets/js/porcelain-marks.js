@@ -72,7 +72,7 @@
   const PATHS = ($('main').dataset.json || '/data/porcelain-marks.json,porcelain-marks.json').split(',');
   async function load() {
     for (const p of PATHS) {
-      try { const r = await fetch(p.trim(), {cache: 'no-cache'}); if (r.ok) return await r.json(); } catch (e) {}
+      try { const r = await fetch(p.trim() + (p.includes('?') ? '&' : '?') + 'v=20261207d', {cache: 'no-store'}); if (r.ok) return await r.json(); } catch (e) {}
     }
     throw new Error('load');
   }
@@ -246,3 +246,4 @@
   load().then(d => { D = d; prep(); controls(); render(); })
     .catch(() => { $('#grid').innerHTML = `<p class="err">${bi({zh: '款识数据加载失败。若在本地预览，请用本地服务器打开（如 python3 -m http.server），而非直接双击文件。', en: 'Could not load mark data. If previewing locally, serve the folder (e.g. python3 -m http.server) instead of opening the file directly.'})}</p>`; });
 })();
+

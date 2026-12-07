@@ -847,20 +847,21 @@
         "auspicious"
       ],
       "sc": [
+        "seal",
         "kai",
         "blue-hand"
       ],
       "layout": {
-        "zh": "四字青花 · 双行，多为随意手写",
-        "en": "Four characters in blue, two columns, usually loosely hand-written"
+        "zh": "四字青花 · 双行手写，或方形双框篆书",
+        "en": "Four characters in blue: hand-written in two columns, or seal script in a square frame"
       },
       "obs": {
         "zh": [
-          "明末至清代民窑习见吉语款，字形随意，常带行书笔意",
+          "明末至清代民窑习见吉语款；手写款字形随意、常带行书笔意，篆书款则笔画方折、边框粗重",
           "多见于碗、盘、罐等日用器，青花发色随时代与窑口而异"
         ],
         "en": [
-          "Common folk-kiln good-wish mark from late Ming through Qing; loose, semi-cursive writing",
+          "Common auspicious mark on kiln wares from late Ming through Qing; hand-written versions are loose and cursive, seal-script versions have squared strokes and a heavy frame",
           "Mostly on bowls, dishes and jars; cobalt tone varies by period and kiln"
         ]
       },
@@ -868,14 +869,15 @@
         "zh": "吉言款本身不能断代，须以胎釉、青料与器型为主；后仿款字形多规整呆板。",
         "en": "Auspicious marks do not date a piece by themselves; rely on body, glaze, cobalt and form. Later copies are often rigidly neat."
       },
-      "img": "/assets/images/marks/fuguijiaqi.svg",
+      "img": "/assets/images/marks/fuguijiaqi.jpg",
       "link": "/collection?era=qing-kangxi",
       "kw": [
         "富贵佳器",
         "吉言款",
         "民窑",
         "auspicious"
-      ]
+      ],
+      "photo": true
     },
     {
       "id": "yongqing-changchun",

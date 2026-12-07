@@ -408,6 +408,57 @@
       ]
     },
     {
+      "id": "yongzheng-yuzhi",
+      "cols": [
+        "雍正",
+        "御製"
+      ],
+      "frame": "double-square",
+      "ink": "blue",
+      "name": {
+        "zh": "雍正御製",
+        "en": "Yongzheng Yuzhi (Imperial Commission)"
+      },
+      "eras": [
+        "qing-yongzheng"
+      ],
+      "types": [
+        "reign"
+      ],
+      "sc": [
+        "seal",
+        "blue-hand"
+      ],
+      "layout": {
+        "zh": "四字篆书 · 双行，青花双框",
+        "en": "Four characters, two columns, seal script, blue double square"
+      },
+      "obs": {
+        "zh": [
+          "「御製」二字标明为御用之物，多见珐琅彩、粉彩与单色釉精品",
+          "字口深峻，青花沉于釉下，双框线条平直规整；款多书于足内"
+        ],
+        "en": [
+          "“Yuzhi” (imperially made) points to wares for imperial use, often enamelled or monochrome pieces",
+          "Deeply cut strokes, cobalt sunk beneath the glaze, straight regular double frame; usually inside the foot"
+        ]
+      },
+      "warn": {
+        "zh": "「雍正御製」寄托款在晚清民国及当代仿品中都很常见，须结合胎釉、彩料、画工与器型综合判断，不能凭款断代。",
+        "en": "Apocryphal Yongzheng Yuzhi marks are common in late Qing, Republic and modern copies. Judge by body, glaze, enamels, painting and form — never by the mark alone."
+      },
+      "img": "/assets/images/marks/yongzheng-yuzhi.jpg",
+      "link": "/collection?era=qing-yongzheng",
+      "kw": [
+        "雍正",
+        "雍正御制",
+        "雍正御製",
+        "yongzheng",
+        "御製",
+        "seal mark"
+      ]
+    },
+    {
       "id": "qianlong-seal",
       "cols": [
         "大清",

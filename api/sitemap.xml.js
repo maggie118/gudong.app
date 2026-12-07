@@ -18,9 +18,9 @@ const LAUNCH = '2026-11-01';
 const STATIC = [
   { loc: '/',                       lastmod: LAUNCH },
   { loc: '/about',                  lastmod: LAUNCH },
-  { loc: '/collection',             lastmod: LAUNCH },
-  { loc: '/insights',                lastmod: LAUNCH },
-  { loc: '/pricing',                 lastmod: LAUNCH },
+  { loc: '/collection',             lastmod: '2026-12-07' },
+  { loc: '/insights',                lastmod: '2026-12-07' },
+  { loc: '/pricing', lastmod: '2026-12-07' },
   { loc: '/privacy',                lastmod: LAUNCH },
   { loc: '/terms',                  lastmod: LAUNCH },
   { loc: '/sellers/',                lastmod: LAUNCH },
@@ -74,7 +74,7 @@ const STATIC = [
     'hongmu-table-value-singapore','chu-dau-vs-jingdezhen','chinese-export-porcelain-europe',
     // 2026-12-07 第六批长尾文章（新加坡/东南亚·泰国/欧美·英国）
     'nyonya-silver-value-singapore','bencharong-authenticity-thailand','sell-inherited-chinese-porcelain-uk',
-  ].map(slug => ({ loc: `/insights/${slug}`, lastmod: LAUNCH })),
+  ].map(slug => ({ loc: `/insights/${slug}`, lastmod: ['nyonya-silver-value-singapore','bencharong-authenticity-thailand','sell-inherited-chinese-porcelain-uk'].includes(slug) ? '2026-12-07' : LAUNCH })),
   // 2026-12-06 辨伪笔记（配合 Facebook 讨论帖，承接站外流量）
   // gd-note:auto —— 由 scripts/build-item-note.js 自动追加，勿手改此段
   // gd-hub:auto
@@ -125,14 +125,21 @@ function esc(s) {
 function buildXml(staticUrls, items, sellers) {
   const parts = ['<?xml version="1.0" encoding="UTF-8"?>'];
   parts.push('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">');
+  const seen = new Set();
   for (const u of staticUrls) {
+    if (seen.has(u.loc)) continue;
+    seen.add(u.loc);
     parts.push(`  <url>`);
     parts.push(`    <loc>${esc(SITE + u.loc)}</loc>`);
+    if (u.lastmod) parts.push(`    <lastmod>${esc(u.lastmod)}</lastmod>`);
     parts.push(`  </url>`);
   }
   for (const s of sellers) {
+    if (seen.has(s.loc)) continue;
+    seen.add(s.loc);
     parts.push(`  <url>`);
     parts.push(`    <loc>${esc(SITE + s.loc)}</loc>`);
+    if (s.lastmod) parts.push(`    <lastmod>${esc(s.lastmod)}</lastmod>`);
     parts.push(`  </url>`);
   }
   for (const it of items) {

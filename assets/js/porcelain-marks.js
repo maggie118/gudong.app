@@ -127,7 +127,7 @@
     return true;
   }
   const typeOf = id => D.filters.type.find(t => t.id === id);
-  const IMG_V = '20261207k';
+  const IMG_V = '20261207l';
   const imgSrc = m => esc(m.img) + (String(m.img).startsWith('/') ? `?v=${IMG_V}` : '');
   function card(m) {
     const tags = m.eras.slice(0, 2).map(e => eraMap[e] && `<span class="tag">${bi(eraMap[e])}</span>`).join('') +

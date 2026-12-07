@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="大明宣德年製 字形示意">
+  <defs>
+    <radialGradient id="paper" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#FCF8EF"/>
+      <stop offset="70%" stop-color="#F6F0E4"/>
+      <stop offset="100%" stop-color="#EFE7D8"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#paper)"/>
+  <g opacity="0.55">
+  <circle cx="300" cy="300" r="228" fill="none" stroke="#2E5C8A" stroke-width="7"/>
+  <circle cx="300" cy="300" r="210" fill="none" stroke="#2E5C8A" stroke-width="3.2"/>
+  <text x="356.64" y="228.96" text-anchor="middle" font-size="96.0" fill="#2E5C8A" font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif" font-weight="600">大</text>
+  <text x="356.64" y="334.56" text-anchor="middle" font-size="96.0" fill="#2E5C8A" font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif" font-weight="600">明</text>
+  <text x="356.64" y="440.16" text-anchor="middle" font-size="96.0" fill="#2E5C8A" font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif" font-weight="600">宣</text>
+  <text x="243.36" y="228.96" text-anchor="middle" font-size="96.0" fill="#2E5C8A" font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif" font-weight="600">德</text>
+  <text x="243.36" y="334.56" text-anchor="middle" font-size="96.0" fill="#2E5C8A" font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif" font-weight="600">年</text>
+  <text x="243.36" y="440.16" text-anchor="middle" font-size="96.0" fill="#2E5C8A" font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif" font-weight="600">製</text>
+  </g>
+</svg>

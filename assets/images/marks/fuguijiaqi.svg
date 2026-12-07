@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="富貴佳器 字形示意">
+  <defs>
+    <radialGradient id="paper" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#FCF8EF"/>
+      <stop offset="70%" stop-color="#F6F0E4"/>
+      <stop offset="100%" stop-color="#EFE7D8"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#paper)"/>
+  <g opacity="0.55">
+  
+  <text x="356.64" y="281.76" text-anchor="middle" font-size="96.0" fill="#2E5C8A" font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif" font-weight="600">富</text>
+  <text x="356.64" y="387.36" text-anchor="middle" font-size="96.0" fill="#2E5C8A" font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif" font-weight="600">貴</text>
+  <text x="243.36" y="281.76" text-anchor="middle" font-size="96.0" fill="#2E5C8A" font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif" font-weight="600">佳</text>
+  <text x="243.36" y="387.36" text-anchor="middle" font-size="96.0" fill="#2E5C8A" font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif" font-weight="600">器</text>
+  </g>
+</svg>

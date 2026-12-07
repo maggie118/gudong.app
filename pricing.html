@@ -1099,6 +1099,17 @@ body[data-lang="en"] .pm-addon-desc.en, body[data-lang="en"] .pm-addon-title em 
         #social-addon summary{cursor:pointer;font-weight:600;color:var(--color-primary-dark);min-height:32px}
         #social-addon details p{margin:.6rem 0 0}
         @media(max-width:900px){#social-addon .sa-grid{grid-template-columns:1fr}}
+        #social-addon .sa-more{margin-top:1.5rem;padding-top:1.3rem;border-top:1px solid var(--color-border)}
+        #social-addon .sa-more h4{font-family:var(--font-serif);font-size:1.02rem;color:var(--color-primary-dark);margin:0 0 .25rem}
+        #social-addon .sa-more .sa-more-sub{font-size:.82rem;color:var(--color-text-muted);margin:0 0 1rem;line-height:1.6}
+        #social-addon .sa-groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.3rem}
+        #social-addon .sa-group h5{font-size:.75rem;letter-spacing:.1em;color:var(--color-bronze-muted);margin:0 0 .5rem;text-transform:uppercase}
+        #social-addon .sa-row{display:flex;justify-content:space-between;align-items:baseline;gap:.7rem;padding:.4rem 0;border-bottom:1px dashed var(--color-border);font-size:.83rem;line-height:1.55;color:var(--color-text)}
+        #social-addon .sa-row b{font-weight:600;color:var(--color-primary-dark);white-space:nowrap;font-size:.82rem}
+        #social-addon .sa-row:last-child{border-bottom:0}
+        #social-addon .sa-more-note{font-size:.78rem;color:var(--color-text-muted);margin:1rem 0 0;line-height:1.65}
+        @media(max-width:1100px){#social-addon .sa-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+        @media(max-width:640px){#social-addon .sa-groups{grid-template-columns:1fr}}
       </style>
       <div class="sa-head">
         <div class="sa-kicker">Optional Social Media Add-on</div>
@@ -1124,6 +1135,38 @@ body[data-lang="en"] .pm-addon-desc.en, body[data-lang="en"] .pm-addon-title em 
           <p class="sa-body"><span class="zh">每月 8 条双语短视频（每周 2 更）+ 双语文案与标签 + 同步代发</span><span class="en">8 bilingual reels a month (two updates a week), bilingual copy and hashtags, plus posting on your behalf</span></p>
           <p class="sa-fit"><span class="zh">适合：藏品丰富、希望系统化拓展海外客源的藏家</span><span class="en">Best for: established collections building overseas reach systematically</span></p>
         </div>
+      </div>
+      <div class="sa-more">
+        <h4><span class="zh">其他增值服务（Other Add-ons）</span><span class="en">Other Add-ons</span></h4>
+        <p class="sa-more-sub"><span class="zh">按件计费或按区间报价，可与上架、藏馆年费一并选购；也可单买。</span><span class="en">Priced per item or quoted by range — add them to a listing or a gallery plan, or buy on their own.</span></p>
+        <div class="sa-groups">
+          <div class="sa-group">
+            <h5><span class="zh">图片与文案</span><span class="en">Photos &amp; copy</span></h5>
+            <div class="sa-row"><span><span class="zh">图片文字整理包（4 张优化 + 资料整理）</span><span class="en">Photo &amp; copy package (4 optimised photos + write-up)</span></span><b>S$100<span class="zh">/ 件</span><span class="en">/ item</span></b></div>
+            <div class="sa-row"><span><span class="zh">底款 · 款识 · 瑕疵特写整理</span><span class="en">Marks &amp; flaw close-up set</span></span><b>S$30–60</b></div>
+            <div class="sa-row"><span><span class="zh">加图 / 补拍特写</span><span class="en">Extra photos / reshoot</span></span><b><span class="zh">按需报价</span><span class="en">On request</span></b></div>
+          </div>
+          <div class="sa-group">
+            <h5><span class="zh">曝光推广</span><span class="en">Exposure</span></h5>
+            <div class="sa-row"><span><span class="zh">分类页优先展示 7 天</span><span class="en">Category top placement, 7 days</span></span><b>S$39</b></div>
+            <div class="sa-row"><span><span class="zh">首页精选额外 7 天</span><span class="en">Extra 7 days on homepage</span></span><b>S$69</b></div>
+            <div class="sa-row"><span><span class="zh">首页精选 14 天</span><span class="en">Homepage feature, 14 days</span></span><b>S$119</b></div>
+            <div class="sa-row"><span><span class="zh">专题推荐曝光（瓷器／钱币／藏馆／编辑精选）</span><span class="en">Topical feature (porcelain / coins / collections / editor's picks)</span></span><b><span class="zh">S$149 起</span><span class="en">from S$149</span></b></div>
+          </div>
+          <div class="sa-group">
+            <h5><span class="zh">摄影与图录</span><span class="en">Photography &amp; catalogues</span></h5>
+            <div class="sa-row"><span><span class="zh">单件藏品完整摄影</span><span class="en">Full single-item photo shoot</span></span><b>S$120–250</b></div>
+            <div class="sa-row"><span><span class="zh">中英双语图录 PDF</span><span class="en">Bilingual catalogue PDF</span></span><b>S$129–199</b></div>
+            <div class="sa-row"><span><span class="zh">高端藏品完整图录</span><span class="en">Deluxe complete catalogue</span></span><b>S$250–500</b></div>
+          </div>
+          <div class="sa-group">
+            <h5><span class="zh">私家藏馆专属</span><span class="en">Private gallery only</span></h5>
+            <div class="sa-row"><span><span class="zh">藏馆藏品 PDF（10 件内，超出每 10 件 +S$20）</span><span class="en">Collection PDF (up to 10 items; +S$20 per extra 10)</span></span><b><span class="zh">S$39 起</span><span class="en">from S$39</span></b></div>
+            <div class="sa-row"><span><span class="zh">藏家专访 · 藏家故事</span><span class="en">Collector interview / story</span></span><b>S$99–199<span class="zh">/ 篇</span><span class="en">/ piece</span></b></div>
+            <div class="sa-row"><span><span class="zh">实物摄影上门（按城市与件数报价）</span><span class="en">On-site photography (quoted by city and volume)</span></span><b><span class="zh">按需报价</span><span class="en">On request</span></b></div>
+          </div>
+        </div>
+        <p class="sa-more-note"><span class="zh">区间报价项在您提交后确认，不预先计入合计；曝光位一律标明「推广」，不影响自然排序；资料编排与摄影不等于鉴定，平台不把未经核实的年代、来源或真伪写成结论；以上均不含付费广告投放。</span><span class="en">Range-priced items are confirmed after you submit and are not included in the total upfront. Every paid placement is labelled “promoted” and never alters organic order. Editing and photography are not authentication; unverified dating, provenance or authenticity is never presented as our conclusion. Paid advertising is not included.</span></p>
       </div>
       <div class="sa-foot">
         <span><span class="zh">私家藏馆与专业上架已含 1 条免费额度，超出部分按本套餐计费；素材需 3–8 张清晰照片或手机片段 + 一句卖点。</span><span class="en">The Private Gallery and Professional Listing already include one complimentary video; anything beyond that follows these packages. Materials: 3–8 clear photos or phone clips plus one selling line.</span></span>

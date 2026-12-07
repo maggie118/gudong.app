@@ -361,6 +361,58 @@
       "photo": true
     },
     {
+      "id": "kangxi-yuzhi",
+      "cols": [
+        "康熙",
+        "御製"
+      ],
+      "frame": "double-square",
+      "ink": "blue",
+      "name": {
+        "zh": "康熙御製",
+        "en": "Kangxi Yuzhi (Imperial Made)"
+      },
+      "eras": [
+        "qing-kangxi"
+      ],
+      "types": [
+        "reign"
+      ],
+      "sc": [
+        "kai",
+        "blue-hand"
+      ],
+      "layout": {
+        "zh": "四字楷书 · 双行，青花双线方框",
+        "en": "Four characters, regular script, two columns, blue double-line square"
+      },
+      "obs": {
+        "zh": [
+          "「御製」标明御用，康熙朝多用于珐琅彩、色釉等御用器",
+          "字口细劲、结体偏长，双框线细而匀，青花沉于釉下"
+        ],
+        "en": [
+          "“Yuzhi” marks imperial use; on Kangxi wares mostly enamelled or monochrome imperial pieces",
+          "Fine, slender strokes, tall proportions, thin even double frame with cobalt sunk under the glaze"
+        ]
+      },
+      "warn": {
+        "zh": "「康熙御製」寄托款自晚清至当代仿品极多，且多配彩绘作旧；须看胎釉、彩料与画工，不能凭款断代。",
+        "en": "Apocryphal Kangxi Yuzhi marks are extremely common from late Qing to the present, often with retouched enamels. Judge by body, glaze, pigments and painting."
+      },
+      "img": "/assets/images/marks/kangxi-yuzhi.jpg",
+      "photo": true,
+      "link": "/collection?era=qing-kangxi",
+      "kw": [
+        "康熙",
+        "康熙御制",
+        "康熙御製",
+        "kangxi",
+        "御製",
+        "yuzhi mark"
+      ]
+    },
+    {
       "id": "yongzheng-6char",
       "cols": [
         "大清雍",

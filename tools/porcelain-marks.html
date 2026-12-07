@@ -33,7 +33,15 @@
 {"@type":"DefinedTerm","name":"Apocryphal Mark 寄托款","description":"A mark of an earlier reign added as homage or imitation."},
 {"@type":"DefinedTerm","name":"Underglaze Blue 青花","description":"Cobalt painted under the glaze."},
 {"@type":"DefinedTerm","name":"Overglaze Iron-Red 矾红","description":"Iron-red enamel fired on top of the glaze."}]}]}</script>
-</head>
+<style>
+/* 语言显示：内联兜底，确保 .zh/.en 随 data-lang 正确切换 */
+html[data-lang="zh"] .en, body[data-lang="zh"] .en { display: none !important; }
+html[data-lang="en"] .zh, body[data-lang="en"] .zh { display: none !important; }
+html[data-lang="both"] .bi > .en { display: block !important; margin-top: .22em; }
+html[data-lang="both"] .chip .en { display: inline !important; margin-left: .3em; font-size: .86em; }
+html[data-lang="both"] .frow .en, html[data-lang="both"] .flabel .en { display: inline !important; margin-left: .25em; }
+html[data-lang="both"] .notice .en { display: block !important; margin-top: .3em; }
+</style></head>
 <body data-lang="zh">
 <header>
         <div class="header-left">

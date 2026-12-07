@@ -127,15 +127,16 @@
     return true;
   }
   const typeOf = id => D.filters.type.find(t => t.id === id);
-  const IMG_V = '20261207e';
+  const IMG_V = '20261207f';
   const imgSrc = m => esc(m.img) + (String(m.img).startsWith('/') ? `?v=${IMG_V}` : '');
   function card(m) {
     const tags = m.eras.slice(0, 2).map(e => eraMap[e] && `<span class="tag">${bi(eraMap[e])}</span>`).join('') +
       m.types.map(t => typeOf(t) && `<span class="tag t">${bi(typeOf(t))}</span>`).join('') +
       (m.indicative ? `<span class="tag ind">${bi({zh: '格式示意', en: 'Template'})}</span>` : '') +
       (m.photo ? `<span class="tag ph">${bi({zh: '实拍底款', en: 'Photographed'})}</span>` : '');
+    const bg = m.img ? ` has-bg" style="background-image:url('${imgSrc(m)}')"` : '"';
     return `<article class="card" id="m-${esc(m.id)}">
-      <button type="button" class="spec" data-id="${esc(m.id)}" aria-label="放大 Enlarge">${specimen(m)}<img src="${imgSrc(m)}" alt="${esc(m.name.zh)} ${esc(m.name.en)}" loading="lazy">
+      <button type="button" class="spec${bg} data-id="${esc(m.id)}" aria-label="放大 Enlarge">${specimen(m)}
       <span class="zoom">⤢</span></button>
       <div class="cbody"><h3 class="bi"><span class="zh">${esc(m.name.zh)}</span><span class="en">${esc(m.name.en)}</span></h3>
       <div class="tags">${tags}</div>
@@ -149,14 +150,13 @@
     $('#count').innerHTML = bi({zh: `共 ${list.length} 条款识`, en: `${list.length} mark${list.length === 1 ? '' : 's'}`});
     g.innerHTML = list.length ? list.map(card).join('') :
       `<p class="empty">${bi({zh: '没有符合条件的款识，试试放宽筛选或换个关键词。', en: 'No marks match. Try loosening the filters or another keyword.'})}</p>`;
-    g.querySelectorAll('.spec img').forEach(im => {
-      const ok = () => im.parentElement.classList.add('has-img');
-      if (im.complete && im.naturalWidth) { ok(); return; }
-      im.addEventListener('load', ok);
-      im.addEventListener('error', () => {
-        if (!im.dataset.retried) { im.dataset.retried = '1'; im.src = im.src + '&r=' + Date.now(); }
-        else im.remove();
-      });
+    // 图片走 CSS 背景，不依赖 load 事件；加载失败就退回字形示意图
+    g.querySelectorAll('.spec.has-bg').forEach(b => {
+      const url = (b.style.backgroundImage || '').replace(/^url\(["']?/, '').replace(/["']?\)$/, '');
+      if (!url) { b.classList.remove('has-bg'); return; }
+      const probe = new Image();
+      probe.onerror = () => { b.classList.remove('has-bg'); b.style.backgroundImage = ''; };
+      probe.src = url;
     });
     renderRelated();
   }
@@ -165,8 +165,8 @@
   const lb = $('#lb');
   $('#grid').addEventListener('click', e => {
     const b = e.target.closest('.spec'); if (!b) return;
-    const m = D.marks.find(x => x.id === b.dataset.id), hasImg = b.classList.contains('has-img');
-    $('#lb-body').innerHTML = `<div class="big">${hasImg ? `<img src="${imgSrc(m)}" alt="${esc(m.name.zh)}">` : specimen(m)}</div>
+    const m = D.marks.find(x => x.id === b.dataset.id), hasImg = b.classList.contains('has-bg');
+    $('#lb-body').innerHTML = `<div class="big">${hasImg ? `<img src="${esc(m.img)}${String(m.img).startsWith('/') ? `?v=${IMG_V}` : ''}" alt="${esc(m.name.zh)}">` : specimen(m)}</div>
       <h3 class="bi">${bi(m.name)}</h3><p class="layout bi" style="margin-top:.6rem">${bi(m.layout)}</p>`;
     lb.showModal();
   });

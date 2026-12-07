@@ -878,6 +878,59 @@
       ]
     },
     {
+      "id": "yongqing-changchun",
+      "cols": [
+        "永慶",
+        "長春"
+      ],
+      "frame": "none",
+      "ink": "red",
+      "name": {
+        "zh": "永慶長春",
+        "en": "Yong Qing Chang Chun"
+      },
+      "eras": [
+        "qing-kangxi",
+        "qing-guangxu",
+        "export"
+      ],
+      "types": [
+        "auspicious"
+      ],
+      "sc": [
+        "kai",
+        "red-stamp"
+      ],
+      "layout": {
+        "zh": "四字矾红楷书 · 双行，书于外底",
+        "en": "Four characters, iron-red regular script, two columns on the base"
+      },
+      "obs": {
+        "zh": [
+          "吉言款，康熙至晚清民窑与外销器上都常见",
+          "矾红书于底釉之上，随器手写，字口松软、笔画不匀"
+        ],
+        "en": [
+          "An auspicious phrase common on kiln wares and export pieces from Kangxi through late Qing",
+          "Iron-red painted straight onto the glaze, hand-written per piece with soft, uneven strokes"
+        ]
+      },
+      "warn": {
+        "zh": "吉言款不含年号，不能据以断代；须结合底釉、彩料与器型综合判断。",
+        "en": "No reign name: cannot date a piece on its own. Weigh base glaze, enamels and form."
+      },
+      "img": "/assets/images/marks/yongqing-changchun.jpg",
+      "photo": true,
+      "link": "/collection",
+      "kw": [
+        "永庆长春",
+        "永慶長春",
+        "吉言款",
+        "auspicious mark",
+        "yongqing changchun"
+      ]
+    },
+    {
       "id": "lingzhi",
       "sym": "lingzhi",
       "frame": "none",

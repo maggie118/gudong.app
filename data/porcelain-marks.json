@@ -513,6 +513,59 @@
       ]
     },
     {
+      "id": "jiaqing-seal",
+      "cols": [
+        "大清",
+        "嘉慶",
+        "年製"
+      ],
+      "frame": "double-square",
+      "ink": "blue",
+      "name": {
+        "zh": "大清嘉慶年製（篆书）",
+        "en": "Da Qing Jiaqing Nianzhi (Seal Script)"
+      },
+      "eras": [
+        "qing-jiaqing"
+      ],
+      "types": [
+        "reign"
+      ],
+      "sc": [
+        "seal",
+        "blue-hand"
+      ],
+      "layout": {
+        "zh": "六字三行篆书 · 方框，青花书于足内",
+        "en": "Six characters, three columns, seal script in a square frame, underglaze blue inside the foot"
+      },
+      "obs": {
+        "zh": [
+          "篆书结体方整，笔画等粗，转折圆中带方",
+          "款字外常加细线方框；釉面白润，器底修足规整"
+        ],
+        "en": [
+          "Square, even seal-script forms with uniform strokes and rounded-square turns",
+          "Often within a fine square frame; white glaze and neatly finished foot"
+        ]
+      },
+      "warn": {
+        "zh": "嘉慶篆书款与乾隆、道光款结构相近，晚清民国仿款更多；须结合青料发色、釉面与画工综合判断，不能凭款断代。",
+        "en": "Jiaqing seal marks resemble Qianlong and Daoguang ones, and late Qing/Republic copies are common. Judge by cobalt tone, glaze and painting — never by the mark alone."
+      },
+      "img": "/assets/images/marks/jiaqing-seal.jpg",
+      "photo": true,
+      "link": "/collection?era=qing-jiaqing",
+      "kw": [
+        "嘉庆",
+        "嘉慶",
+        "大清嘉庆年制",
+        "jiaqing",
+        "篆书",
+        "seal mark"
+      ]
+    },
+    {
       "id": "shendetang",
       "cols": [
         "慎德",

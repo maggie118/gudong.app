@@ -7,7 +7,7 @@
     </radialGradient>
   </defs>
   <rect width="600" height="600" fill="url(#paper)"/>
-  <g opacity="0.55">
+  <g opacity="0.92">
   <g transform="scale(6)" fill="none" stroke="#2E5C8A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="50" cy="50" r="44"/><circle cx="50" cy="50" r="38"/>
     <path d="M38 28l22 22-22 22-22-22z"/><path d="M62 28l22 22-22 22-22-22z"/>

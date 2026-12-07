@@ -7,7 +7,7 @@
     </radialGradient>
   </defs>
   <rect width="600" height="600" fill="url(#paper)"/>
-  <g opacity="0.55">
+  <g opacity="0.92">
   
   <text x="356.64" y="281.76" text-anchor="middle" font-size="96.0" fill="#2E5C8A" font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif" font-weight="600">富</text>
   <text x="356.64" y="387.36" text-anchor="middle" font-size="96.0" fill="#2E5C8A" font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif" font-weight="600">貴</text>

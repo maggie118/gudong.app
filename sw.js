@@ -137,7 +137,7 @@
  * 2026-11-26：v131 → v132（全站内部链接统一为 clean URL）
  * - 预缓存清单里的 .html 地址改为无扩展名的 clean 路由，离线命中不再走 308；
  */
-const CACHE_NAME = 'antique-collection-v132';
+const CACHE_NAME = 'antique-collection-v133';
 // 预缓存清单：核心页面 + 常用图标 + 占位图 + 工具页（离线可用）
 // 注意：改用逐个 cache.add，单个 404 不会导致整个 install 失败
 const PRECACHE_ASSETS = [

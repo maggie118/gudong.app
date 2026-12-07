@@ -3,36 +3,90 @@
   "outputDirectory": ".",
   "cleanUrls": true,
   "crons": [
-    { "path": "/api/trigger-rebuild", "schedule": "0 8 * * *" }
+    {
+      "path": "/api/trigger-rebuild",
+      "schedule": "0 8 * * *"
+    }
   ],
   "redirects": [
-    { "source": "/insights/four-arm-guanyin-bronze-note", "destination": "/items/item-limck-01", "permanent": true },
-    { "source": "/insights/dongson-bronze-figure-authenticity", "destination": "/items/item-limck-04", "permanent": true },
-    { "source": "/templates/(.*)", "destination": "/_not_found", "permanent": true }
+    {
+      "source": "/insights/four-arm-guanyin-bronze-note",
+      "destination": "/items/item-limck-01",
+      "permanent": true
+    },
+    {
+      "source": "/insights/dongson-bronze-figure-authenticity",
+      "destination": "/items/item-limck-04",
+      "permanent": true
+    },
+    {
+      "source": "/templates/(.*)",
+      "destination": "/_not_found",
+      "permanent": true
+    }
   ],
   "rewrites": [
-    { "source": "/sitemap.xml", "destination": "/api/sitemap.xml" },
-    { "source": "/items/_template", "destination": "/_not_found" },
-    { "source": "/items/_template.html", "destination": "/_not_found" },
-    { "source": "/items/:id", "destination": "/item?id=:id" }
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/sitemap.xml"
+    },
+    {
+      "source": "/items/_template",
+      "destination": "/_not_found"
+    },
+    {
+      "source": "/items/_template.html",
+      "destination": "/_not_found"
+    },
+    {
+      "source": "/items/:id",
+      "destination": "/item?id=:id"
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "Access-Control-Allow-Origin", "value": "*" }
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
       ]
     },
     {
       "source": "/sw.js",
       "headers": [
-        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
       ]
     },
     {
       "source": "/seller-inbox",
       "headers": [
-        { "key": "Cache-Control", "value": "no-store, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/tools/porcelain-marks",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/data/porcelain-marks.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0, must-revalidate"
+        }
       ]
     }
   ]

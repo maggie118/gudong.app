@@ -385,10 +385,12 @@
         }
         .app-install-btn svg { width: 12px; height: 12px; flex-shrink: 0; fill: currentColor; }
            LANG VISIBILITY
+        /* ============================================================
            ============================================================ */
         html[data-lang="en"] .zh, body[data-lang="en"] .zh { display: none !important; }
         html[data-lang="zh"] .en, body[data-lang="zh"] .en { display: none !important; }
            FOCUS VISIBLE & PRESS FEEDBACK (keyboard / touch)
+        /* ============================================================
            ============================================================ */
         a:focus-visible,
         button:focus-visible,

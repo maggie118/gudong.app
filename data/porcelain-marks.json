@@ -348,14 +348,15 @@
         "zh": "光绪及民国仿康熙款常见；化学青料发色偏灰暗或刺眼，字体较刻板。",
         "en": "Guangxu and Republic copies are common; chemical cobalt looks dull-grey or glaring and the writing is stiffer."
       },
-      "img": "/assets/images/marks/kangxi-6char.svg",
+      "img": "/assets/images/marks/kangxi-6char.jpg",
       "link": "/collection?era=qing-kangxi",
       "kw": [
         "康熙",
         "大清康熙年制",
         "kangxi",
         "翠毛蓝"
-      ]
+      ],
+      "photo": true
     },
     {
       "id": "yongzheng-6char",
@@ -398,7 +399,7 @@
         "zh": "乾隆、嘉庆及晚清均有仿雍正款；须对照彩料粉润度、胎釉与画工。",
         "en": "Qianlong, Jiaqing and late Qing copy Yongzheng marks; compare enamel softness, body, glaze and painting."
       },
-      "img": "/assets/images/marks/yongzheng-6char.svg",
+      "img": "/assets/images/marks/yongzheng-6char.jpg",
       "link": "/collection?era=qing-yongzheng",
       "kw": [
         "雍正",
@@ -406,7 +407,8 @@
         "yongzheng",
         "粉彩",
         "famille rose"
-      ]
+      ],
+      "photo": true
     },
     {
       "id": "yongzheng-yuzhi",

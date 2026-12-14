@@ -1,13 +1,91 @@
 {
-  "updated": "2026-12-07",
-  "count": 95,
+  "updated": "2026-12-14",
+  "count": 98,
   "latest": [
-    "bencharong-authenticity-thailand",
-    "nyonya-silver-value-singapore",
-    "sell-inherited-chinese-porcelain-uk",
-    "chinese-export-porcelain-europe"
+    "burmese-mandalay-lacquerware",
+    "singapore-porcelain-white-bloom",
+    "us-estate-sale-chinese-porcelain",
+    "bencharong-authenticity-thailand"
   ],
   "articles": [
+    {
+      "slug": "burmese-mandalay-lacquerware",
+      "kicker": {
+        "zh": "器物考据 · 断代",
+        "en": "OBJECTS · DATING"
+      },
+      "title": {
+        "zh": "缅甸曼德勒漆器怎么辨年代？金箔、胎木、款识三个观察点",
+        "en": "Dating Burmese Mandalay lacquerware: body, lacquer and gold leaf"
+      },
+      "desc": {
+        "zh": "竹篾胎还是整木胎、thitsi 漆层与开片、金箔与 kalein 镶嵌的手工痕迹，再加款识与出口纸标。",
+        "en": "Woven bamboo or turned wood, thitsi layers and crackle, gold leaf and kalein inlay — plus marks and export labels."
+      },
+      "date": "2026-12-14",
+      "read": {
+        "zh": "7 分钟",
+        "en": "7 min"
+      },
+      "mark": "漆",
+      "tone": "guide",
+      "series": {
+        "zh": "器物与杂项",
+        "en": "Objects & Misc"
+      }
+    },
+    {
+      "slug": "singapore-porcelain-white-bloom",
+      "kicker": {
+        "zh": "本地指南 · 辨伪",
+        "en": "LOCAL · AUTHENTICATION"
+      },
+      "title": {
+        "zh": "新加坡瓷器表面的白霜是包浆还是作旧？3 个判断点",
+        "en": "White bloom on porcelain in Singapore's humidity: patina or faked ageing?"
+      },
+      "desc": {
+        "zh": "水碱从哪来、怎么看分布、擦一下会怎样——三步分清环境析出的白霜与酸洗、胶膜做旧的假霜。",
+        "en": "Where salt bloom comes from, how it sits, and what a wipe reveals — three steps to separate real bloom from acid and glue fakery."
+      },
+      "date": "2026-12-14",
+      "read": {
+        "zh": "7 分钟",
+        "en": "7 min"
+      },
+      "mark": "霜",
+      "tone": "pitfall",
+      "series": {
+        "zh": "新加坡本地",
+        "en": "Local Singapore"
+      }
+    },
+    {
+      "slug": "us-estate-sale-chinese-porcelain",
+      "kicker": {
+        "zh": "交易渠道 · 海外淘货",
+        "en": "STRATEGY · SOURCING"
+      },
+      "title": {
+        "zh": "在美国 estate sale 买中国瓷器：5 个现场判断与出价纪律",
+        "en": "Buying Chinese porcelain at US estate sales: five on-site checks and a bidding discipline"
+      },
+      "desc": {
+        "zh": "纸片优先于标签、侧光找修补、底足对款识、辨成套、算到手成本——现场五个动作与封顶价写法。",
+        "en": "Paper before tag, raking light for repairs, foot and mark, matched sets, true cost — five checks and how to set a ceiling."
+      },
+      "date": "2026-12-14",
+      "read": {
+        "zh": "7 分钟",
+        "en": "7 min"
+      },
+      "mark": "淘",
+      "tone": "market",
+      "series": {
+        "zh": "传世与策略",
+        "en": "Strategy"
+      }
+    },
     {
       "slug": "bencharong-authenticity-thailand",
       "kicker": {

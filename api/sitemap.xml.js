@@ -13,6 +13,16 @@ import path from 'path';
 const SITE = 'https://www.gudong.app';
 const LAUNCH = '2026-11-01';
 
+// 分批上线的 insights 文章 lastmod（未列出的走 LAUNCH）
+const RECENT_LAST_MOD = {
+  'nyonya-silver-value-singapore': '2026-12-07',
+  'bencharong-authenticity-thailand': '2026-12-07',
+  'sell-inherited-chinese-porcelain-uk': '2026-12-07',
+  'singapore-porcelain-white-bloom': '2026-12-14',
+  'burmese-mandalay-lacquerware': '2026-12-14',
+  'us-estate-sale-chinese-porcelain': '2026-12-14',
+};
+
 // ---------- Static pages (no data dependency) ----------
 // lastmod format: YYYY-MM-DD.
 const STATIC = [
@@ -74,7 +84,9 @@ const STATIC = [
     'hongmu-table-value-singapore','chu-dau-vs-jingdezhen','chinese-export-porcelain-europe',
     // 2026-12-07 第六批长尾文章（新加坡/东南亚·泰国/欧美·英国）
     'nyonya-silver-value-singapore','bencharong-authenticity-thailand','sell-inherited-chinese-porcelain-uk',
-  ].map(slug => ({ loc: `/insights/${slug}`, lastmod: ['nyonya-silver-value-singapore','bencharong-authenticity-thailand','sell-inherited-chinese-porcelain-uk'].includes(slug) ? '2026-12-07' : LAUNCH })),
+    // 2026-12-14 第七批长尾文章（新加坡/东南亚·缅甸/欧美·美国）
+    'singapore-porcelain-white-bloom','burmese-mandalay-lacquerware','us-estate-sale-chinese-porcelain',
+  ].map(slug => ({ loc: `/insights/${slug}`, lastmod: RECENT_LAST_MOD[slug] || LAUNCH })),
   // 2026-12-06 辨伪笔记（配合 Facebook 讨论帖，承接站外流量）
   // gd-note:auto —— 由 scripts/build-item-note.js 自动追加，勿手改此段
   // gd-hub:auto

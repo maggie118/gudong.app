@@ -15,6 +15,17 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const OUT_FILE = path.join(ROOT, 'data', 'listings.json');
 
+// ---------- 手工下架名单（构建期过滤，改这里即可立刻生效，不依赖表格） ----------
+// 命中后：该卖家的全部藏品移出公开列表，藏馆（sellers 页与 /sellers 索引）一并下线。
+// 恢复上架时把 id 从这里删掉即可。id 比较不区分大小写。
+const TAKEDOWN_SELLERS = [
+  'ng-lk', // 2026-12-19 应站主要求下架：藏馆 + 2 件藏品
+];
+function isTakedownSeller(id) {
+  const key = String(id == null ? '' : id).trim().toLowerCase();
+  return !!key && TAKEDOWN_SELLERS.includes(key);
+}
+
 const BASE  = process.env.AIRTABLE_BASE_ID;
 const TABLE = process.env.AIRTABLE_TABLE;
 const TOKEN = process.env.AIRTABLE_TOKEN;
@@ -441,6 +452,7 @@ async function main() {
 
   const active = records
     .filter(r => String((r.fields && r.fields.status) || '').trim().toLowerCase() === 'active')
+    .filter(r => !isTakedownSeller((r.fields || {}).seller_id))
     .map(mapItem)
     .sort((a, b) => String(b.listed_at || b._createdTime || '').localeCompare(String(a.listed_at || a._createdTime || '')));
 
@@ -485,6 +497,12 @@ async function main() {
     log('sellers fetch failed, keeping existing sellers:', e.message);
     sellers = null;
   }
+  // 手工下架：藏馆一并下线（放在回填/到期判断之前，避免下架家被重新写回）
+  if (Array.isArray(sellers) && sellers.length) {
+    const before = sellers.length;
+    sellers = sellers.filter(s => !isTakedownSeller(s.seller_id));
+    if (sellers.length !== before) log(`[下架] 藏馆移除 ${before - sellers.length} 家（TAKEDOWN_SELLERS）`);
+  }
   if (Array.isArray(sellers) && sellers.length) {
     // —— 创始藏家编号回填：表格里这一列常被漏填，空值时沿用上一次 listings.json 的值，
     //    避免「号已经发出去、站上却消失」。以表格为最终口径，只有空值才回填。
@@ -510,7 +528,7 @@ async function main() {
         expiredGalleries.map(s => `${s.seller_id}(${s.gallery_expires_at})`).join(', '));
     }
   } else if (old && Array.isArray(old.sellers) && old.sellers.length) {
-    payload.sellers = old.sellers;
+    payload.sellers = old.sellers.filter(s => !isTakedownSeller(s.seller_id));
   }
 
   // ---------- 今日发现 = 付费曝光位 ----------

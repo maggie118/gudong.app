@@ -20,6 +20,7 @@ const OUT_FILE = path.join(ROOT, 'data', 'listings.json');
 // 恢复上架时把 id 从这里删掉即可。id 比较不区分大小写。
 const TAKEDOWN_SELLERS = [
   'ng-lk', // 2026-12-19 应站主要求下架：藏馆 + 2 件藏品
+  'yak-bc', // 2026-12-19 应站主要求下架：藏馆 + 3 件藏品
 ];
 function isTakedownSeller(id) {
   const key = String(id == null ? '' : id).trim().toLowerCase();

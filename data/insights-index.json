@@ -1,13 +1,91 @@
 {
-  "updated": "2026-12-14",
-  "count": 98,
+  "updated": "2026-12-21",
+  "count": 101,
   "latest": [
-    "burmese-mandalay-lacquerware",
-    "singapore-porcelain-white-bloom",
-    "us-estate-sale-chinese-porcelain",
-    "bencharong-authenticity-thailand"
+    "france-regional-auction-chinese-antiques",
+    "malaysia-pewter-antique-authenticity",
+    "singapore-yuan-shikai-value-2026",
+    "burmese-mandalay-lacquerware"
   ],
   "articles": [
+    {
+      "slug": "france-regional-auction-chinese-antiques",
+      "kicker": {
+        "zh": "交易渠道 · 欧洲拍场",
+        "en": "STRATEGY · EUROPEAN SALEROOMS"
+      },
+      "title": {
+        "zh": "法国外省拍卖行买中国古董：图录、佣金与缺席出价的实操",
+        "en": "Buying Chinese antiques at French regional auctions: catalogues, fees and absentee bids"
+      },
+      "desc": {
+        "zh": "到手价约落槌价 1.25–1.40 倍：六个图录术语、费用清单、缺席出价写法与提货验货流程。",
+        "en": "All-in cost 1.25–1.40x hammer: catalogue phrases, the fee stack, absentee bids and collection."
+      },
+      "date": "2026-12-21",
+      "read": {
+        "zh": "8 分钟",
+        "en": "8 min"
+      },
+      "mark": "槌",
+      "tone": "strategy",
+      "series": {
+        "zh": "传世与策略",
+        "en": "Strategy"
+      }
+    },
+    {
+      "slug": "malaysia-pewter-antique-authenticity",
+      "kicker": {
+        "zh": "鉴定辨伪 · 南洋锡器",
+        "en": "AUTHENTICATION · PEWTER"
+      },
+      "title": {
+        "zh": "马来西亚老锡器怎么辨真假？款记、焊点、氧化三层看",
+        "en": "Old Malaysian pewter: how to tell antique from modern reproductions"
+      },
+      "desc": {
+        "zh": "先看焊点再看钢印——手工锡焊的锉痕、冲打钢印的挤压、凹深凸浅的氧化，三层筛掉现代仿品。",
+        "en": "Read the solder before the stamp: hand-file marks, struck marks, recess-darkened oxidation."
+      },
+      "date": "2026-12-21",
+      "read": {
+        "zh": "7 分钟",
+        "en": "7 min"
+      },
+      "mark": "锡",
+      "tone": "pitfall",
+      "series": {
+        "zh": "器物与杂项",
+        "en": "Objects & Misc"
+      }
+    },
+    {
+      "slug": "singapore-yuan-shikai-value-2026",
+      "kicker": {
+        "zh": "行情观察 · 银元估价",
+        "en": "MARKET · SILVER DOLLARS"
+      },
+      "title": {
+        "zh": "袁大头三年在新加坡现在值多少钱？2026 回收行情与品相差价",
+        "en": "What a 1914 Yuan Shikai silver dollar is worth in Singapore in 2026"
+      },
+      "desc": {
+        "zh": "普通流通 S$85–150、美品 S$180–320、原光评级 S$400 起——五个价格因素与四条本地变现渠道。",
+        "en": "S$85–150 circulated, S$180–320 choice, S$400+ uncirculated — five factors and four selling routes."
+      },
+      "date": "2026-12-21",
+      "read": {
+        "zh": "7 分钟",
+        "en": "7 min"
+      },
+      "mark": "洋",
+      "tone": "market",
+      "series": {
+        "zh": "新加坡本地",
+        "en": "Local Singapore"
+      }
+    },
     {
       "slug": "burmese-mandalay-lacquerware",
       "kicker": {

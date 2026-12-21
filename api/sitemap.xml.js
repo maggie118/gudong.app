@@ -21,6 +21,9 @@ const RECENT_LAST_MOD = {
   'singapore-porcelain-white-bloom': '2026-12-14',
   'burmese-mandalay-lacquerware': '2026-12-14',
   'us-estate-sale-chinese-porcelain': '2026-12-14',
+  'singapore-yuan-shikai-value-2026': '2026-12-21',
+  'malaysia-pewter-antique-authenticity': '2026-12-21',
+  'france-regional-auction-chinese-antiques': '2026-12-21',
 };
 
 // ---------- Static pages (no data dependency) ----------
@@ -86,6 +89,8 @@ const STATIC = [
     'nyonya-silver-value-singapore','bencharong-authenticity-thailand','sell-inherited-chinese-porcelain-uk',
     // 2026-12-14 第七批长尾文章（新加坡/东南亚·缅甸/欧美·美国）
     'singapore-porcelain-white-bloom','burmese-mandalay-lacquerware','us-estate-sale-chinese-porcelain',
+    // 2026-12-21 第八批长尾文章（新加坡/东南亚·马来西亚/欧美·法国）
+    'singapore-yuan-shikai-value-2026','malaysia-pewter-antique-authenticity','france-regional-auction-chinese-antiques',
   ].map(slug => ({ loc: `/insights/${slug}`, lastmod: RECENT_LAST_MOD[slug] || LAUNCH })),
   // 2026-12-06 辨伪笔记（配合 Facebook 讨论帖，承接站外流量）
   // gd-note:auto —— 由 scripts/build-item-note.js 自动追加，勿手改此段
